@@ -2,6 +2,9 @@
 
 - Site copy, links and image paths live in `content/site.json`, which Jordan edits through /admin. Change words there,
   not in `build.py`. `build.py` only holds templates and the plugin release blocks (`TONAL`, `BRIDGE`, `DOLLY`).
+- Lightdesk's release data comes from the app's own repo (jordanmansfield-lang/sift): its CI writes
+  `content/releases/lightdesk.json`, `public/downloads/lightdesk/Lightdesk-<version>.zip` and
+  `public/downloads/lightdesk/appcast.xml` (the feed the app's updater reads). Don't hand-edit them.
 - Copy refers to release numbers through placeholders (`{tonal.version}`, `{tonal.file}`, `{dolly.version}` and so on,
   listed in `TOKENS` in `build.py`). Add a new placeholder there when a new plugin ships.
 - After changing `build.py` or `content/site.json`, run `python3 build.py` and commit `public/` too. The *Build site*

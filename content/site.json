@@ -437,7 +437,7 @@
             },
             {
               "name": "Update",
-              "text": "Download the new version here and replace the old one in Applications. Your tags live beside your photos, so nothing is lost.",
+              "text": "Lightdesk updates itself. Once a day it checks for a new version and asks before installing it, or choose Lightdesk → Check for Updates. Your tags live beside your photos, so nothing is lost.",
               "status": ""
             }
           ]
@@ -458,6 +458,11 @@
             {
               "name": "Z",
               "text": "Fill the screen, then press again to go back to your last zoom.",
+              "status": "Full view"
+            },
+            {
+              "name": "Drag",
+              "text": "When you’re zoomed in, drag the photo to move around it.",
               "status": "Full view"
             },
             {

@@ -52,13 +52,15 @@ DOLLY_FILE = f"downloads/dolly/Dolly-{DOLLY['version']}.ccx"
 
 # ---------- Lightdesk releases ----------
 # The Mac photo viewer (first released as Sift), built and tested in the private
-# jordanmansfield-lang/sift repo (its "latest" release holds Lightdesk.zip). To ship a new
-# version: save that zip here as public/downloads/lightdesk/Lightdesk-<version>.zip, update
-# these lines, run `python3 build.py`, commit and push.
+# jordanmansfield-lang/sift repo. Its CI writes each release here: content/releases/lightdesk.json
+# (version, notes, signature), public/downloads/lightdesk/Lightdesk-<version>.zip and
+# public/downloads/lightdesk/appcast.xml, the feed the app's built-in updater (Sparkle) reads.
+# Don't edit those by hand: change the app's version in the sift repo and push.
+_LD = json.load(open(os.path.join(ROOT, "content", "releases", "lightdesk.json"), encoding="utf-8"))
 LIGHTDESK = {
-    "version": "0.2.1",
-    "summary": "Fixes the Info panel drawing each photo's details over the last one's",
-    "min_macos": "13",
+    "version": _LD["version"],
+    "summary": _LD.get("summary", ""),
+    "min_macos": re.sub(r"\.0$", "", _LD.get("min_macos", "13")),
 }
 LIGHTDESK_FILE = f"downloads/lightdesk/Lightdesk-{LIGHTDESK['version']}.zip"
 

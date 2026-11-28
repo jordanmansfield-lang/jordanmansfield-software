@@ -1,6 +1,6 @@
 {
-  "version": "0.2.1",
-  "summary": "Fixes the Info panel drawing each photo's details over the last one's",
+  "version": "0.3.0",
+  "summary": "Lightdesk now keeps itself up to date.",
   "page": "https://jordanmansfield.dev/lightdesk.html",
-  "download": "https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.2.1.zip"
+  "download": "https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.3.0.zip"
 }

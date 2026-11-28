@@ -1,0 +1,14 @@
+{
+  "version": "0.3.0",
+  "build": "23",
+  "min_macos": "13.0",
+  "summary": "Lightdesk now keeps itself up to date.",
+  "notes": [
+    "Checks for a new version once a day and asks before installing it",
+    "Lightdesk › Check for Updates… looks straight away",
+    "Zoomed in, the pointer turns into a hand: drag to move around the photo"
+  ],
+  "length": 1871266,
+  "ed_signature": "cGZYf47tQskGhbSL1uZDtKTP9dNASTvFVpFwqWi1460L74mlJUWe/biWoMWy0/H+yUi6EW4bEQ+bLpTvAR44Ag==",
+  "date": "Sat, 28 Nov 2026 16:47:17 +0000"
+}
