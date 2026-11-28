@@ -402,6 +402,14 @@
         "src": "assets/lightdesk-icon.png",
         "alt": "The Lightdesk app icon"
       },
+      "share": {
+        "image": "assets/lightdesk-og.png",
+        "twitter_image": "assets/lightdesk-twitter.png",
+        "alt": "Lightdesk, fast photo viewing and culling for Mac, beside a Lightdesk window showing a folder of wedding photos",
+        "favicon": "assets/lightdesk-favicon.svg",
+        "favicon_png": "assets/lightdesk-favicon-32.png",
+        "apple_touch_icon": "assets/lightdesk-apple-touch-icon.png"
+      },
       "about_title": "What it does",
       "body": [
         "I built Lightdesk when the photo viewer I used moved to a subscription. It covers the part of the job before editing: look through every frame, tag the keepers, then copy or move them where they need to go.",

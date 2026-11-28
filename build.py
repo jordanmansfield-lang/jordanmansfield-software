@@ -100,18 +100,61 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&display=swap">')
 
 
-def head(title, desc):
+SITE_URL = "https://jordanmansfield.dev"
+
+
+def head(title, desc, path="", share=None):
+    """The <head>: title, description, link-preview tags, and the icons. `path` is the page's
+    address on the site ("" for the home page, "lightdesk" for lightdesk.html, None for none). `share` is a
+    project's optional "share" block in site.json: its preview images and its own icons."""
+    share = share or {}
+    t, d = html.escape(title), html.escape(desc)
+    tags = []
+    if path is not None:
+        url = f"{SITE_URL}/{path}" if path else f"{SITE_URL}/"
+        tags += [f'<link rel="canonical" href="{url}">', f'<meta property="og:url" content="{url}">']
+    tags += [
+        '<meta property="og:type" content="website">',
+        '<meta property="og:site_name" content="Jordan Mansfield">',
+        '<meta property="og:locale" content="en_GB">',
+        f'<meta property="og:title" content="{t}">',
+        f'<meta property="og:description" content="{d}">',
+        f'<meta name="twitter:title" content="{t}">',
+        f'<meta name="twitter:description" content="{d}">',
+    ]
+    if share.get("image"):
+        alt = html.escape(share.get("alt", ""))
+        w, h = Image.open(os.path.join(OUT, share["image"])).size
+        tw = share.get("twitter_image") or share["image"]
+        tags += [
+            f'<meta property="og:image" content="{SITE_URL}/{share["image"]}">',
+            f'<meta property="og:image:width" content="{w}">',
+            f'<meta property="og:image:height" content="{h}">',
+            f'<meta property="og:image:alt" content="{alt}">',
+            '<meta name="twitter:card" content="summary_large_image">',
+            f'<meta name="twitter:image" content="{SITE_URL}/{tw}">',
+            f'<meta name="twitter:image:alt" content="{alt}">',
+        ]
+    else:
+        tags.append('<meta name="twitter:card" content="summary">')
+    if share.get("favicon"):
+        tags.append(f'<link rel="icon" href="{share["favicon"]}" type="image/svg+xml">')
+        if share.get("favicon_png"):
+            tags.append(f'<link rel="icon" href="{share["favicon_png"]}" type="image/png" sizes="32x32">')
+    else:
+        tags.append('<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">')
+    if share.get("apple_touch_icon"):
+        tags.append(f'<link rel="apple-touch-icon" href="{share["apple_touch_icon"]}">')
+    tag_html = "\n".join(tags)
     return f'''<!DOCTYPE html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(title)}</title>
-<meta name="description" content="{html.escape(desc)}">
-<meta property="og:title" content="{html.escape(title)}">
-<meta property="og:description" content="{html.escape(desc)}">
+<title>{t}</title>
+<meta name="description" content="{d}">
+{tag_html}
 <meta name="theme-color" content="#f7f5f0">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 {FONTS}
 <link rel="stylesheet" href="assets/site.css">
 </head>
@@ -228,7 +271,7 @@ for i, p in enumerate(PROJECTS):
     icon = p.get("icon") or {}
     icon_html = f'<img class="project-icon" src="{icon["src"]}" alt="{html.escape(icon.get("alt", ""))}" width="96" height="96">' if icon.get("src") else ""
     sections = "".join(rows_section(s["title"], s["rows"]) for s in p["sections"])
-    page = head(f'{p["name"]} — Jordan Mansfield', p["lede"]) + f'''
+    page = head(f'{p["name"]} — Jordan Mansfield', p["lede"], p["slug"], p.get("share")) + f'''
 {header(back=True)}
 <main id="main">
 <section class="hero hero--project">
@@ -262,7 +305,7 @@ for i, p in enumerate(PROJECTS):
     with open(f'{OUT}/{p["slug"]}.html', "w") as f:
         f.write(page)
 
-notfound = head("Not found — Jordan Mansfield", "Page not found.") + f'''
+notfound = head("Not found — Jordan Mansfield", "Page not found.", None) + f'''
 {header()}
 <main id="main">
 <section class="hero">
