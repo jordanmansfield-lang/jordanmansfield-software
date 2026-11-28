@@ -56,8 +56,8 @@ DOLLY_FILE = f"downloads/dolly/Dolly-{DOLLY['version']}.ccx"
 # version: save that zip here as public/downloads/lightdesk/Lightdesk-<version>.zip, update
 # these lines, run `python3 build.py`, commit and push.
 LIGHTDESK = {
-    "version": "0.2.0",
-    "summary": "Sift is now Lightdesk, with a new icon",
+    "version": "0.2.1",
+    "summary": "Fixes the Info panel drawing each photo's details over the last one's",
     "min_macos": "13",
 }
 LIGHTDESK_FILE = f"downloads/lightdesk/Lightdesk-{LIGHTDESK['version']}.zip"

@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0",
-  "summary": "Sift is now Lightdesk, with a new icon",
+  "version": "0.2.1",
+  "summary": "Fixes the Info panel drawing each photo's details over the last one's",
   "page": "https://jordanmansfield.dev/lightdesk.html",
-  "download": "https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.2.0.zip"
+  "download": "https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.2.1.zip"
 }
