@@ -1,5 +1,5 @@
 {
-  "_readme": "Everything on jordanmansfield.dev that you can edit. Edited at /admin; build.py turns it into the pages in public/. Text can include {tonal.version}, {tonal.min_premiere}, {tonal.file}, {bridge.version}, {bridge.file}, {dolly.version}, {dolly.min_premiere} and {dolly.file}, which are filled in from the release blocks in build.py.",
+  "_readme": "Everything on jordanmansfield.dev that you can edit. Edited at /admin; build.py turns it into the pages in public/. Text can include {tonal.version}, {tonal.min_premiere}, {tonal.file}, {bridge.version}, {bridge.file}, {dolly.version}, {dolly.min_premiere}, {dolly.file}, {sift.version}, {sift.min_macos} and {sift.file}, which are filled in from the release blocks in build.py.",
   "home": {
     "title": "Jordan Mansfield",
     "description": "Wedding photographer in Horsham, West Sussex, building the software his work runs on.",
@@ -370,6 +370,109 @@
         }
       ],
       "links": []
+    },
+    {
+      "slug": "sift",
+      "show": true,
+      "name": "Sift",
+      "display": "Si*ft*",
+      "kind": "macOS app",
+      "short": "A fast photo viewer for culling, tagging and sorting",
+      "tag": "macOS",
+      "lede": "A fast Mac photo viewer for getting through a whole wedding’s RAW files: view, colour-tag, sort and file them.",
+      "meta": [
+        {
+          "label": "Works on",
+          "value": "macOS {sift.min_macos} or later, Apple silicon and Intel"
+        },
+        {
+          "label": "Opens",
+          "value": "CR2 · CR3 · JPEG · PNG · GIF · HEIC · MP4 · MOV"
+        },
+        {
+          "label": "Version",
+          "value": "{sift.version}"
+        }
+      ],
+      "image": {
+        "src": "assets/sift-thumbnails.jpg",
+        "alt": "Sift’s thumbnail view: a folder tree of wedding folders, a grid of photos with colour-tag bars, and a filter for each tag colour"
+      },
+      "about_title": "What it does",
+      "body": [
+        "I built Sift when the photo viewer I used moved to a subscription. It covers the part of the job before editing: look through every frame, tag the keepers, then copy or move them where they need to go.",
+        "Speed comes first. Canon stores a full-size JPEG inside every CR2 and CR3, so Sift shows that instead of developing the RAW, and loads the next few photos before you reach them. Thumbnails are saved, so a folder opens faster the second time.",
+        "Colour tags are saved in small .xmp files beside each photo, where Photo Mechanic and Lightroom keep theirs, so tags you’ve already made in Photo Mechanic show up straight away. Number keys 1 to 9 each give a colour, and you choose which."
+      ],
+      "sections": [
+        {
+          "title": "Install",
+          "rows": [
+            {
+              "name": "Download",
+              "text": "Get the .zip using the button above.",
+              "status": ""
+            },
+            {
+              "name": "Install",
+              "text": "Double-click it, then drag Sift into Applications.",
+              "status": ""
+            },
+            {
+              "name": "Open",
+              "text": "Sift isn’t from the App Store, so the first time you open it macOS asks you to confirm. Go to System Settings → Privacy & Security, scroll down and click Open Anyway. You only do this once.",
+              "status": ""
+            },
+            {
+              "name": "Update",
+              "text": "Download the new version here and replace the old one in Applications. Your tags live beside your photos, so nothing is lost.",
+              "status": ""
+            }
+          ]
+        },
+        {
+          "title": "Keys",
+          "rows": [
+            {
+              "name": "1–9",
+              "text": "Colour-tag the selected photos. Press the same number again to remove it; 0 clears.",
+              "status": "Both views"
+            },
+            {
+              "name": "+ −",
+              "text": "Thumbnail size in the grid; zoom from 15% to 200% in the full view.",
+              "status": "Both views"
+            },
+            {
+              "name": "Z",
+              "text": "Fill the screen, then press again to go back to your last zoom.",
+              "status": "Full view"
+            },
+            {
+              "name": "↵ and Esc",
+              "text": "Open the selected photo, and go back to the thumbnails.",
+              "status": "Both views"
+            },
+            {
+              "name": "← →",
+              "text": "Previous and next photo.",
+              "status": "Full view"
+            },
+            {
+              "name": "⌘T",
+              "text": "Open another folder in a new tab.",
+              "status": "Both views"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Download Sift {sift.version} for Mac",
+          "url": "{sift.file}",
+          "download": true
+        }
+      ]
     }
   ],
   "footer": {
