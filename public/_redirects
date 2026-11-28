@@ -1,0 +1,4 @@
+# Sift was renamed Lightdesk in version 0.2.0
+/sift /lightdesk 301
+/sift.html /lightdesk 301
+/downloads/sift/* /lightdesk 301

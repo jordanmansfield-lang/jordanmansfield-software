@@ -156,6 +156,7 @@ p { margin: 0; }
 .eyebrow { text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 28px; }
 .display { font-size: clamp(76px, 12vw, 176px); line-height: 0.88; letter-spacing: -0.025em; }
 .display--project { font-size: clamp(64px, 10vw, 152px); line-height: 0.9; overflow-wrap: anywhere; }
+.project-icon { display: block; width: 96px; height: 96px; margin: 0 0 18px -9px; }
 .intro { margin-top: 48px; max-width: 560px; font-size: 20px; line-height: 1.55; }
 .lede { margin-top: 36px; max-width: 640px; font-family: var(--serif); font-size: clamp(24px, 2.4vw, 32px); line-height: 1.3; }
 

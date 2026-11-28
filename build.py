@@ -50,24 +50,24 @@ DOLLY = {
 }
 DOLLY_FILE = f"downloads/dolly/Dolly-{DOLLY['version']}.ccx"
 
-# ---------- Sift releases ----------
-# The Mac photo viewer, built and tested in the private jordanmansfield-lang/sift repo
-# (its "latest" release holds Sift.zip). To ship a new version: save that zip here as
-# public/downloads/sift/Sift-<version>.zip, update these lines, run `python3 build.py`,
-# commit and push.
-SIFT = {
-    "version": "0.1.0",
-    "summary": "First release",
+# ---------- Lightdesk releases ----------
+# The Mac photo viewer (first released as Sift), built and tested in the private
+# jordanmansfield-lang/sift repo (its "latest" release holds Lightdesk.zip). To ship a new
+# version: save that zip here as public/downloads/lightdesk/Lightdesk-<version>.zip, update
+# these lines, run `python3 build.py`, commit and push.
+LIGHTDESK = {
+    "version": "0.2.0",
+    "summary": "Sift is now Lightdesk, with a new icon",
     "min_macos": "13",
 }
-SIFT_FILE = f"downloads/sift/Sift-{SIFT['version']}.zip"
+LIGHTDESK_FILE = f"downloads/lightdesk/Lightdesk-{LIGHTDESK['version']}.zip"
 
 # Placeholders the copy in content/site.json can use.
 TOKENS = {
     "{tonal.version}": TONAL["version"], "{tonal.min_premiere}": TONAL["min_premiere"], "{tonal.file}": TONAL_FILE,
     "{bridge.version}": BRIDGE["version"], "{bridge.file}": BRIDGE_FILE,
     "{dolly.version}": DOLLY["version"], "{dolly.min_premiere}": DOLLY["min_premiere"], "{dolly.file}": DOLLY_FILE,
-    "{sift.version}": SIFT["version"], "{sift.min_macos}": SIFT["min_macos"], "{sift.file}": SIFT_FILE,
+    "{lightdesk.version}": LIGHTDESK["version"], "{lightdesk.min_macos}": LIGHTDESK["min_macos"], "{lightdesk.file}": LIGHTDESK_FILE,
 }
 
 
@@ -225,6 +225,8 @@ for i, p in enumerate(PROJECTS):
         shot = f'<figure class="shot"><img src="{image["src"]}" alt="{html.escape(image.get("alt", ""))}"></figure>'
     else:
         shot = '<figure class="shot"><span class="mono muted">[SCREENSHOT]</span></figure>'
+    icon = p.get("icon") or {}
+    icon_html = f'<img class="project-icon" src="{icon["src"]}" alt="{html.escape(icon.get("alt", ""))}" width="96" height="96">' if icon.get("src") else ""
     sections = "".join(rows_section(s["title"], s["rows"]) for s in p["sections"])
     page = head(f'{p["name"]} — Jordan Mansfield', p["lede"]) + f'''
 {header(back=True)}
@@ -232,6 +234,7 @@ for i, p in enumerate(PROJECTS):
 <section class="hero hero--project">
 {leak("project")}
 <div class="wrap hero__inner">
+{icon_html}
 <p class="eyebrow mono">{i+1:02d} — {p["kind"]}</p>
 <h1 class="display display--project">{styled(p["display"])}</h1>
 <p class="lede">{p["lede"]}</p>
@@ -279,7 +282,7 @@ with open(OUT + "/assets/favicon.svg", "w") as f:
     f.write('''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><radialGradient id="g" cx="0.3" cy="0.35" r="0.75"><stop offset="0" stop-color="#f2b25c"/><stop offset="0.55" stop-color="#e9772f"/><stop offset="1" stop-color="#e9772f" stop-opacity="0"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="#f7f5f0"/><circle cx="26" cy="28" r="30" fill="url(#g)"/></svg>''')
 # ---------- plugin update feeds (each plugin reads its own version.json) ----------
 for slug, name, rel, rel_file in [("tonal", "Tonal", TONAL, TONAL_FILE), ("dolly", "Dolly", DOLLY, DOLLY_FILE),
-                                    ("sift", "Sift", SIFT, SIFT_FILE)]:
+                                    ("lightdesk", "Lightdesk", LIGHTDESK, LIGHTDESK_FILE)]:
     os.makedirs(f"{OUT}/downloads/{slug}", exist_ok=True)
     if not os.path.exists(f"{OUT}/{rel_file}"):
         print(f"WARNING: {rel_file} is missing from public/ (the download link will 404)")
