@@ -466,8 +466,8 @@
               "status": "Full view"
             },
             {
-              "name": "↵ and Esc",
-              "text": "Open the selected photo, and go back to the thumbnails.",
+              "name": "Space, ↵ and Esc",
+              "text": "Space or ↵ opens the selected photo; ↵ or Esc goes back to the thumbnails.",
               "status": "Both views"
             },
             {

@@ -1,13 +1,12 @@
 {
-  "version": "0.3.1",
-  "build": "27",
+  "version": "0.3.2",
+  "build": "28",
   "min_macos": "13.0",
-  "summary": "Lightdesk is now signed and notarised by Apple, so it opens without the security warning.",
+  "summary": "Space opens the selected photo.",
   "notes": [
-    "Signed with Jordan Mansfield's Developer ID and checked by Apple before release",
-    "Updates are signed with a new key, so 0.3.0 needs this version downloading by hand once"
+    "In the thumbnail view, Space now opens the selected photo, just like Return"
   ],
-  "length": 1937100,
-  "ed_signature": "c5LKw1Y+1FA06rgkERHm8saq6D6GZwnzEURrA5S0PEe44tQ3E2e5bqIMsmCiyAmCGR2sjenUj9dl6U4ry2ntBw==",
-  "date": "Sun, 29 Nov 2026 05:22:32 +0000"
+  "length": 1938494,
+  "ed_signature": "VYQj7j9doUj3ZlAJiB2NbEPZL8XWFkbIF55uu7PFpEv7bFj1v2E+7x2m4LSjGg8BFVh2Mm1oj7hbC37SALHIDw==",
+  "date": "Sun, 29 Nov 2026 05:30:46 +0000"
 }

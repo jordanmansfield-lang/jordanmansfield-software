@@ -1,6 +1,6 @@
 {
-  "version": "0.3.1",
-  "summary": "Lightdesk is now signed and notarised by Apple, so it opens without the security warning.",
+  "version": "0.3.2",
+  "summary": "Space opens the selected photo.",
   "page": "https://jordanmansfield.dev/lightdesk.html",
-  "download": "https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.3.1.zip"
+  "download": "https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.3.2.zip"
 }

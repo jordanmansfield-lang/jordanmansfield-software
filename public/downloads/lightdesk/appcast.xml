@@ -6,13 +6,13 @@
     <description>Updates for Lightdesk</description>
     <language>en</language>
     <item>
-      <title>Lightdesk 0.3.1</title>
-      <pubDate>Sun, 29 Nov 2026 05:22:32 +0000</pubDate>
-      <sparkle:version>27</sparkle:version>
-      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <title>Lightdesk 0.3.2</title>
+      <pubDate>Sun, 29 Nov 2026 05:30:46 +0000</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Lightdesk is now signed and notarised by Apple, so it opens without the security warning.</p><ul><li>Signed with Jordan Mansfield&#x27;s Developer ID and checked by Apple before release</li><li>Updates are signed with a new key, so 0.3.0 needs this version downloading by hand once</li></ul>]]></description>
-      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.3.1.zip" length="1937100" type="application/octet-stream" sparkle:edSignature="c5LKw1Y+1FA06rgkERHm8saq6D6GZwnzEURrA5S0PEe44tQ3E2e5bqIMsmCiyAmCGR2sjenUj9dl6U4ry2ntBw=="/>
+      <description><![CDATA[<p>Space opens the selected photo.</p><ul><li>In the thumbnail view, Space now opens the selected photo, just like Return</li></ul>]]></description>
+      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.3.2.zip" length="1938494" type="application/octet-stream" sparkle:edSignature="VYQj7j9doUj3ZlAJiB2NbEPZL8XWFkbIF55uu7PFpEv7bFj1v2E+7x2m4LSjGg8BFVh2Mm1oj7hbC37SALHIDw=="/>
     </item>
   </channel>
 </rss>
