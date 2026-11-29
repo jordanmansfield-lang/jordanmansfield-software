@@ -6,13 +6,13 @@
     <description>Updates for Lightdesk</description>
     <language>en</language>
     <item>
-      <title>Lightdesk 0.3.0</title>
-      <pubDate>Sat, 28 Nov 2026 16:47:17 +0000</pubDate>
-      <sparkle:version>23</sparkle:version>
-      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <title>Lightdesk 0.3.1</title>
+      <pubDate>Sun, 29 Nov 2026 05:22:32 +0000</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Lightdesk now keeps itself up to date.</p><ul><li>Checks for a new version once a day and asks before installing it</li><li>Lightdesk › Check for Updates… looks straight away</li><li>Zoomed in, the pointer turns into a hand: drag to move around the photo</li></ul>]]></description>
-      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.3.0.zip" length="1871266" type="application/octet-stream" sparkle:edSignature="cGZYf47tQskGhbSL1uZDtKTP9dNASTvFVpFwqWi1460L74mlJUWe/biWoMWy0/H+yUi6EW4bEQ+bLpTvAR44Ag=="/>
+      <description><![CDATA[<p>Lightdesk is now signed and notarised by Apple, so it opens without the security warning.</p><ul><li>Signed with Jordan Mansfield&#x27;s Developer ID and checked by Apple before release</li><li>Updates are signed with a new key, so 0.3.0 needs this version downloading by hand once</li></ul>]]></description>
+      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.3.1.zip" length="1937100" type="application/octet-stream" sparkle:edSignature="c5LKw1Y+1FA06rgkERHm8saq6D6GZwnzEURrA5S0PEe44tQ3E2e5bqIMsmCiyAmCGR2sjenUj9dl6U4ry2ntBw=="/>
     </item>
   </channel>
 </rss>

@@ -432,7 +432,7 @@
             },
             {
               "name": "Open",
-              "text": "Lightdesk isn’t from the App Store, so the first time you open it macOS asks you to confirm. Go to System Settings → Privacy & Security, scroll down and click Open Anyway. You only do this once.",
+              "text": "Lightdesk is signed and checked by Apple, so it opens straight away. The first time, macOS asks if you’re sure you want to open an app from the internet: click Open.",
               "status": ""
             },
             {
