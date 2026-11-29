@@ -1,6 +1,6 @@
 {
-  "version": "0.3.2",
-  "summary": "Space opens the selected photo.",
+  "version": "0.3.3",
+  "summary": "Import from your card, checked photo by photo. Plus Shift-click, \u2318\u232b to bin and E to edit.",
   "page": "https://jordanmansfield.dev/lightdesk.html",
-  "download": "https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.3.2.zip"
+  "download": "https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.3.3.zip"
 }

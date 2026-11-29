@@ -379,7 +379,7 @@
       "kind": "macOS app",
       "short": "A fast photo viewer for culling, tagging and sorting",
       "tag": "macOS",
-      "lede": "A fast Mac photo viewer for getting through a whole wedding’s RAW files: view, colour-tag, sort and file them.",
+      "lede": "A fast Mac photo viewer for getting through a whole wedding’s RAW files: import them from the card, then view, colour-tag, sort and file them.",
       "meta": [
         {
           "label": "Works on",
@@ -413,6 +413,7 @@
       "about_title": "What it does",
       "body": [
         "I built Lightdesk when the photo viewer I used moved to a subscription. It covers the part of the job before editing: look through every frame, tag the keepers, then copy or move them where they need to go.",
+        "Importing comes first. Lightdesk copies a card to your Mac and a backup drive at the same time, reads every copy back and checks it against the card before keeping it, and never overwrites anything. Put the card back in after shooting more and only the new photos are copied. Lightdesk never changes anything on the card.",
         "Speed comes first. Canon stores a full-size JPEG inside every CR2 and CR3, so Lightdesk shows that instead of developing the RAW, and loads the next few photos before you reach them. Thumbnails are saved, so a folder opens faster the second time.",
         "Colour tags are saved in small .xmp files beside each photo, where Photo Mechanic and Lightroom keep theirs, so tags you’ve already made in Photo Mechanic show up straight away. Number keys 1 to 9 each give a colour, and you choose which."
       ],
@@ -446,6 +447,11 @@
           "title": "Keys",
           "rows": [
             {
+              "name": "⇧⌘I",
+              "text": "Import from a card. Lightdesk also offers to when you put a card in.",
+              "status": "Anywhere"
+            },
+            {
               "name": "1–9",
               "text": "Colour-tag the selected photos. Press the same number again to remove it; 0 clears.",
               "status": "Both views"
@@ -478,6 +484,21 @@
             {
               "name": "⌘T",
               "text": "Open another folder in a new tab.",
+              "status": "Both views"
+            },
+            {
+              "name": "Shift-click",
+              "text": "Select every photo between the last one you clicked and this one.",
+              "status": "Thumbnails"
+            },
+            {
+              "name": "E",
+              "text": "Open the selected photos in your editing app, chosen in Lightdesk → Settings.",
+              "status": "Both views"
+            },
+            {
+              "name": "⌘⌫",
+              "text": "Move the selected photos to the Bin, after asking. Their .xmp tag files go too.",
               "status": "Both views"
             }
           ]

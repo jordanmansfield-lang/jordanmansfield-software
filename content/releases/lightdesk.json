@@ -1,12 +1,23 @@
 {
-  "version": "0.3.2",
-  "build": "28",
+  "version": "0.3.3",
+  "build": "41",
   "min_macos": "13.0",
-  "summary": "Space opens the selected photo.",
+  "summary": "Import from your card, checked photo by photo. Plus Shift-click, ⌘⌫ to bin and E to edit.",
   "notes": [
-    "In the thumbnail view, Space now opens the selected photo, just like Return"
+    "File › Import from Card… (⇧⌘I) copies a card to a folder, and to a backup drive at the same time if you add one",
+    "Every copy is read back from the drive and checked against the card before it's kept, and nothing is ever overwritten",
+    "Put the card back in later and only the new photos are copied, into the same folder",
+    "Thumbnails show what's on the card: new photos lit, ones already imported dimmed",
+    "A receipt in each folder says exactly what was copied, and the card can eject itself when it's done",
+    "Import opens when you put a card in (switch this off in Lightdesk › Settings…)",
+    "Cards stay read-only: Lightdesk never writes to, tags or deletes anything on a card",
+    "Help › Report a Bug, Request a Feature or Ask a Question sends a message straight to Jordan",
+    "Shift-click selects every photo between the last one you clicked and this one (⌘⇧-click adds the run)",
+    "⌘⌫ moves the selected photos to the Bin, after asking. Their .xmp tag files go too",
+    "E opens the selected photos in your editing app. Choose it in Lightdesk › Settings… (the first E asks)",
+    "The status bar shortens your home folder to ~"
   ],
-  "length": 1938494,
-  "ed_signature": "VYQj7j9doUj3ZlAJiB2NbEPZL8XWFkbIF55uu7PFpEv7bFj1v2E+7x2m4LSjGg8BFVh2Mm1oj7hbC37SALHIDw==",
-  "date": "Sun, 29 Nov 2026 05:30:46 +0000"
+  "length": 2564257,
+  "ed_signature": "/vqDjnFp2+ufz/a7cJ1Suho6dX+DFFoQXWHjFzjtAk/9V4EXn2vnxWM+mpqXLRFj65h0PbfK50SVDV1dEKbsDA==",
+  "date": "Sun, 29 Nov 2026 12:02:58 +0000"
 }

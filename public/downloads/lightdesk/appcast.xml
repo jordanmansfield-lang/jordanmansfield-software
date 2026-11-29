@@ -6,13 +6,13 @@
     <description>Updates for Lightdesk</description>
     <language>en</language>
     <item>
-      <title>Lightdesk 0.3.2</title>
-      <pubDate>Sun, 29 Nov 2026 05:30:46 +0000</pubDate>
-      <sparkle:version>28</sparkle:version>
-      <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
+      <title>Lightdesk 0.3.3</title>
+      <pubDate>Sun, 29 Nov 2026 12:02:58 +0000</pubDate>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>0.3.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Space opens the selected photo.</p><ul><li>In the thumbnail view, Space now opens the selected photo, just like Return</li></ul>]]></description>
-      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.3.2.zip" length="1938494" type="application/octet-stream" sparkle:edSignature="VYQj7j9doUj3ZlAJiB2NbEPZL8XWFkbIF55uu7PFpEv7bFj1v2E+7x2m4LSjGg8BFVh2Mm1oj7hbC37SALHIDw=="/>
+      <description><![CDATA[<p>Import from your card, checked photo by photo. Plus Shift-click, ⌘⌫ to bin and E to edit.</p><ul><li>File › Import from Card… (⇧⌘I) copies a card to a folder, and to a backup drive at the same time if you add one</li><li>Every copy is read back from the drive and checked against the card before it&#x27;s kept, and nothing is ever overwritten</li><li>Put the card back in later and only the new photos are copied, into the same folder</li><li>Thumbnails show what&#x27;s on the card: new photos lit, ones already imported dimmed</li><li>A receipt in each folder says exactly what was copied, and the card can eject itself when it&#x27;s done</li><li>Import opens when you put a card in (switch this off in Lightdesk › Settings…)</li><li>Cards stay read-only: Lightdesk never writes to, tags or deletes anything on a card</li><li>Help › Report a Bug, Request a Feature or Ask a Question sends a message straight to Jordan</li><li>Shift-click selects every photo between the last one you clicked and this one (⌘⇧-click adds the run)</li><li>⌘⌫ moves the selected photos to the Bin, after asking. Their .xmp tag files go too</li><li>E opens the selected photos in your editing app. Choose it in Lightdesk › Settings… (the first E asks)</li><li>The status bar shortens your home folder to ~</li></ul>]]></description>
+      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.3.3.zip" length="2564257" type="application/octet-stream" sparkle:edSignature="/vqDjnFp2+ufz/a7cJ1Suho6dX+DFFoQXWHjFzjtAk/9V4EXn2vnxWM+mpqXLRFj65h0PbfK50SVDV1dEKbsDA=="/>
     </item>
   </channel>
 </rss>
