@@ -2,3 +2,8 @@
 /sift /lightdesk 301
 /sift.html /lightdesk 301
 /downloads/sift/* /lightdesk 301
+
+# Lightdesk's own website (the app's Buy and Lost-your-key buttons come through here, so the
+# address can change without an app update)
+/lightdesk/buy https://lightdesk-site.jordan-mansfield.workers.dev/buy 302
+/lightdesk/licence https://lightdesk-site.jordan-mansfield.workers.dev/licence 302
