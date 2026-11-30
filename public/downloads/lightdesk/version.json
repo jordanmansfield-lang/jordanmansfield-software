@@ -1,6 +1,6 @@
 {
-  "version": "0.3.3",
-  "summary": "Import from your card, checked photo by photo. Plus Shift-click, \u2318\u232b to bin and E to edit.",
+  "version": "0.3.4",
+  "summary": "Rename photos, the scroll wheel in full view, and thumbnail sizes that always change.",
   "page": "https://jordanmansfield.dev/lightdesk.html",
-  "download": "https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.3.3.zip"
+  "download": "https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.3.4.zip"
 }

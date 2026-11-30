@@ -458,7 +458,7 @@
             },
             {
               "name": "+ −",
-              "text": "Thumbnail size in the grid; zoom from 15% to 200% in the full view.",
+              "text": "Thumbnail size in the grid, a column at a time; zoom from 15% to 200% in the full view.",
               "status": "Both views"
             },
             {
@@ -478,7 +478,7 @@
             },
             {
               "name": "← →",
-              "text": "Previous and next photo.",
+              "text": "Previous and next photo. The scroll wheel does the same.",
               "status": "Full view"
             },
             {
@@ -492,13 +492,18 @@
               "status": "Thumbnails"
             },
             {
+              "name": "⇧⌘R",
+              "text": "Rename one photo or a batch: your own words plus a sequence number or the end of the original name. ⌘Z undoes it.",
+              "status": "Both views"
+            },
+            {
               "name": "E",
               "text": "Open the selected photos in your editing app, chosen in Lightdesk → Settings.",
               "status": "Both views"
             },
             {
-              "name": "⌘⌫",
-              "text": "Move the selected photos to the Bin, after asking. Their .xmp tag files go too.",
+              "name": "⌫",
+              "text": "Move the selected photos to the Bin, after asking (↵ says yes). Their .xmp tag files go too.",
               "status": "Both views"
             }
           ]

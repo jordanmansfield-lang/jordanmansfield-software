@@ -6,13 +6,13 @@
     <description>Updates for Lightdesk</description>
     <language>en</language>
     <item>
-      <title>Lightdesk 0.3.3</title>
-      <pubDate>Sun, 29 Nov 2026 12:02:58 +0000</pubDate>
-      <sparkle:version>41</sparkle:version>
-      <sparkle:shortVersionString>0.3.3</sparkle:shortVersionString>
+      <title>Lightdesk 0.3.4</title>
+      <pubDate>Mon, 30 Nov 2026 09:02:52 +0000</pubDate>
+      <sparkle:version>50</sparkle:version>
+      <sparkle:shortVersionString>0.3.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Import from your card, checked photo by photo. Plus Shift-click, ⌘⌫ to bin and E to edit.</p><ul><li>File › Import from Card… (⇧⌘I) copies a card to a folder, and to a backup drive at the same time if you add one</li><li>Every copy is read back from the drive and checked against the card before it&#x27;s kept, and nothing is ever overwritten</li><li>Put the card back in later and only the new photos are copied, into the same folder</li><li>Thumbnails show what&#x27;s on the card: new photos lit, ones already imported dimmed</li><li>A receipt in each folder says exactly what was copied, and the card can eject itself when it&#x27;s done</li><li>Import opens when you put a card in (switch this off in Lightdesk › Settings…)</li><li>Cards stay read-only: Lightdesk never writes to, tags or deletes anything on a card</li><li>Help › Report a Bug, Request a Feature or Ask a Question sends a message straight to Jordan</li><li>Shift-click selects every photo between the last one you clicked and this one (⌘⇧-click adds the run)</li><li>⌘⌫ moves the selected photos to the Bin, after asking. Their .xmp tag files go too</li><li>E opens the selected photos in your editing app. Choose it in Lightdesk › Settings… (the first E asks)</li><li>The status bar shortens your home folder to ~</li></ul>]]></description>
-      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.3.3.zip" length="2564257" type="application/octet-stream" sparkle:edSignature="/vqDjnFp2+ufz/a7cJ1Suho6dX+DFFoQXWHjFzjtAk/9V4EXn2vnxWM+mpqXLRFj65h0PbfK50SVDV1dEKbsDA=="/>
+      <description><![CDATA[<p>Rename photos, the scroll wheel in full view, and thumbnail sizes that always change.</p><ul><li>File › Rename… (⇧⌘R) renames one photo or a batch: your own text plus the end of the original name ({filenamebase:-4}) or a sequence number ({seq}), with every new name shown first</li><li>A RAW and its JPEG keep matching names, their tag file goes with them, nothing is ever overwritten, and ⌘Z puts the old names back</li><li>⌫ moves photos to the Bin in thumbnails and full view, always asking first, and Return says yes</li><li>The scroll wheel steps through photos in full view</li><li>Open several selected photos in full view and you step through just those, still selected when you go back</li><li>After a Shift-click, the arrow keys carry on from the last photo you clicked</li><li>+ and − now always change the thumbnail size you see (a column at a time), and thumbnails can get bigger on big screens</li><li>The Import window&#x27;s backup row and folder name box are laid out properly</li></ul>]]></description>
+      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.3.4.zip" length="2700117" type="application/octet-stream" sparkle:edSignature="jNzEhzGQvlyOu50knm6rpm5cHjoXEKrfaAH/gOWN3W32kJXB+HHf1PV0363lgT3YpaGmG4CAozp3ydr9PyS7Cg=="/>
     </item>
   </channel>
 </rss>
