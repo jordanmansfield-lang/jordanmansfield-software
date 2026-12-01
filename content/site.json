@@ -511,12 +511,7 @@
       ],
       "links": [
         {
-          "label": "Download Lightdesk {lightdesk.version} for Mac",
-          "url": "{lightdesk.file}",
-          "download": true
-        },
-        {
-          "label": "lightdesk.co",
+          "label": "Get Lightdesk at lightdesk.co",
           "url": "https://www.lightdesk.co",
           "download": false
         }
