@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>Lightdesk</title>
-    <link>https://jordanmansfield.dev/lightdesk</link>
+    <link>https://www.lightdesk.co</link>
     <description>Updates for Lightdesk</description>
     <language>en</language>
     <item>
-      <title>Lightdesk 0.3.4</title>
-      <pubDate>Mon, 30 Nov 2026 09:02:52 +0000</pubDate>
-      <sparkle:version>50</sparkle:version>
-      <sparkle:shortVersionString>0.3.4</sparkle:shortVersionString>
+      <title>Lightdesk 0.4.0</title>
+      <pubDate>Tue, 01 Dec 2026 09:53:03 +0000</pubDate>
+      <sparkle:version>53</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Rename photos, the scroll wheel in full view, and thumbnail sizes that always change.</p><ul><li>File › Rename… (⇧⌘R) renames one photo or a batch: your own text plus the end of the original name ({filenamebase:-4}) or a sequence number ({seq}), with every new name shown first</li><li>A RAW and its JPEG keep matching names, their tag file goes with them, nothing is ever overwritten, and ⌘Z puts the old names back</li><li>⌫ moves photos to the Bin in thumbnails and full view, always asking first, and Return says yes</li><li>The scroll wheel steps through photos in full view</li><li>Open several selected photos in full view and you step through just those, still selected when you go back</li><li>After a Shift-click, the arrow keys carry on from the last photo you clicked</li><li>+ and − now always change the thumbnail size you see (a column at a time), and thumbnails can get bigger on big screens</li><li>The Import window&#x27;s backup row and folder name box are laid out properly</li></ul>]]></description>
-      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.3.4.zip" length="2700117" type="application/octet-stream" sparkle:edSignature="jNzEhzGQvlyOu50knm6rpm5cHjoXEKrfaAH/gOWN3W32kJXB+HHf1PV0363lgT3YpaGmG4CAozp3ydr9PyS7Cg=="/>
+      <description><![CDATA[<p>Lightdesk goes on sale (and stays free for you), opens photos from Finder, and Import is back in the toolbar.</p><ul><li>Lightdesk has its own website: lightdesk.co</li><li>New users start a 14-day free trial with their email, then buy a licence key from lightdesk.co</li><li>Anyone who used Lightdesk before this version keeps it free, with nothing to do</li><li>Lightdesk › Licence… shows where you stand and takes a licence key</li><li>Open photos from Finder: Lightdesk is now in Open With, and Get Info › Change All… can make it the app for JPEG, HEIC, CR2, CR3 and other RAW files</li><li>A photo opened from Finder shows in full view in its folder; several open selected; a folder or photos dropped on the Dock icon open too</li><li>Import is the first button in the toolbar again, and turns green while a card is in</li><li>On a small window the toolbar tucks away its labels and lesser buttons instead of cutting anything off</li></ul>]]></description>
+      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.4.0.zip" length="2733687" type="application/octet-stream" sparkle:edSignature="R+/T9WxzgxPJhIrCO287PK/IgG2mg+rk63UHSc/drOnvA6x5oQB+7XAFhx22FswRHd5RrVCkOaFQMJR781kRBw=="/>
     </item>
   </channel>
 </rss>
