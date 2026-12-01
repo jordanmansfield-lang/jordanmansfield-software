@@ -1,19 +1,12 @@
 {
-  "version": "0.4.0",
-  "build": "53",
+  "version": "0.4.1",
+  "build": "57",
   "min_macos": "13.0",
-  "summary": "Lightdesk goes on sale (and stays free for you), opens photos from Finder, and Import is back in the toolbar.",
+  "summary": "Licence keys from lightdesk.co now work in Lightdesk.",
   "notes": [
-    "Lightdesk has its own website: lightdesk.co",
-    "New users start a 14-day free trial with their email, then buy a licence key from lightdesk.co",
-    "Anyone who used Lightdesk before this version keeps it free, with nothing to do",
-    "Lightdesk › Licence… shows where you stand and takes a licence key",
-    "Open photos from Finder: Lightdesk is now in Open With, and Get Info › Change All… can make it the app for JPEG, HEIC, CR2, CR3 and other RAW files",
-    "A photo opened from Finder shows in full view in its folder; several open selected; a folder or photos dropped on the Dock icon open too",
-    "Import is the first button in the toolbar again, and turns green while a card is in",
-    "On a small window the toolbar tucks away its labels and lesser buttons instead of cutting anything off"
+    "Lightdesk recognises licence keys from lightdesk.co, bought and free, from this version on, so update before entering a key"
   ],
-  "length": 2733687,
-  "ed_signature": "R+/T9WxzgxPJhIrCO287PK/IgG2mg+rk63UHSc/drOnvA6x5oQB+7XAFhx22FswRHd5RrVCkOaFQMJR781kRBw==",
-  "date": "Tue, 01 Dec 2026 09:53:03 +0000"
+  "length": 2734115,
+  "ed_signature": "LA+Rv3SUfNhFm9UbSRxu3f9vXLZm7SAiRbHV/oKloSFEFZ9TqNC+YGfqG/CluvE93FDk3dzJflcFr0U32FnkDQ==",
+  "date": "Tue, 01 Dec 2026 18:08:02 +0000"
 }
