@@ -53,8 +53,9 @@ DOLLY_FILE = f"downloads/dolly/Dolly-{DOLLY['version']}.ccx"
 # ---------- Lightdesk releases ----------
 # The Mac photo viewer (first released as Sift), built and tested in the private
 # jordanmansfield-lang/sift repo. Its CI writes each release here: content/releases/lightdesk.json
-# (version, notes, signature), public/downloads/lightdesk/Lightdesk-<version>.zip and
-# public/downloads/lightdesk/appcast.xml, the feed the app's built-in updater (Sparkle) reads.
+# (version, notes, signature), public/downloads/lightdesk/Lightdesk-<version>.zip (what the app's
+# built-in updater, Sparkle, downloads), Lightdesk-<version>.dmg (the download people get: open it and
+# drag Lightdesk into Applications) and public/downloads/lightdesk/appcast.xml, the feed Sparkle reads.
 # Don't edit those by hand: change the app's version in the sift repo and push.
 _LD = json.load(open(os.path.join(ROOT, "content", "releases", "lightdesk.json"), encoding="utf-8"))
 LIGHTDESK = {
@@ -62,7 +63,10 @@ LIGHTDESK = {
     "summary": _LD.get("summary", ""),
     "min_macos": re.sub(r"\.0$", "", _LD.get("min_macos", "13")),
 }
-LIGHTDESK_FILE = f"downloads/lightdesk/Lightdesk-{LIGHTDESK['version']}.zip"
+LIGHTDESK_ZIP = f"downloads/lightdesk/Lightdesk-{LIGHTDESK['version']}.zip"
+LIGHTDESK_DMG = f"downloads/lightdesk/Lightdesk-{LIGHTDESK['version']}.dmg"
+# People download the disk image; versions before 0.4.2 only had the zip.
+LIGHTDESK_FILE = LIGHTDESK_DMG if os.path.exists(os.path.join(ROOT, "public", LIGHTDESK_DMG)) else LIGHTDESK_ZIP
 
 # Placeholders the copy in content/site.json can use.
 TOKENS = {
