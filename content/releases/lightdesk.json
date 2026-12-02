@@ -1,12 +1,12 @@
 {
-  "version": "0.4.6",
-  "build": "72",
+  "version": "0.4.7",
+  "build": "74",
   "min_macos": "13.0",
-  "summary": "Tags only go on photos that are selected.",
+  "summary": "Moving photos to the Bin makes Finder's Bin sound.",
   "notes": [
-    "Clicking empty space and then pressing a tag key no longer tags the photo you had selected before. The same goes for Move to Bin, Rename, Copy, Move and Reveal in Finder: with nothing selected, they do nothing"
+    "You hear the same sound as Finder when photos go to the Bin, so you know it's happened. It stays quiet if \"Play user interface sound effects\" is off in System Settings › Sound"
   ],
-  "length": 2881518,
-  "ed_signature": "0z6CDIAkbN4D01DSjbi7SKYgazzxsHLLcLDg8jly76RliNqRQJrEzuc72IiWzrkIh7xuDFP+2H2s3B18gwJ/BQ==",
-  "date": "Wed, 02 Dec 2026 09:52:22 +0000"
+  "length": 2882774,
+  "ed_signature": "Fd0Ke0rHBJMGYFDFE6EdZ0nGMnAv2JQIzPt76Nze89FooISOr0fSQeh3X6ycGVmOYdhWt7HHcctcMvLSD5W+Aw==",
+  "date": "Wed, 02 Dec 2026 10:04:09 +0000"
 }
