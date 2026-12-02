@@ -1,14 +1,14 @@
 {
-  "version": "0.4.4",
-  "build": "66",
+  "version": "0.4.5",
+  "build": "69",
   "min_macos": "13.0",
-  "summary": "A colour histogram, and Highlights & Shadows.",
+  "summary": "A licence now works on up to 3 of your Macs.",
   "notes": [
-    "The histogram now shows red, green and blue, with the brightness as a fine white line",
-    "Highlights & Shadows: show blown highlights in red, or lost shadow detail in blue, right on the photo, at any zoom. Under the histogram, or click its corners",
-    "The corners light up when a photo clips, and the histogram says how much of the photo is blown or lost"
+    "Entering your key activates it on that Mac, which needs the internet once. After that Lightdesk works offline as before",
+    "Moving to a new Mac? Choose Lightdesk › Licence… › Deactivate this Mac on the old one, or free it up from Find your licence key on lightdesk.co",
+    "If you already have a key, there's nothing to do: Lightdesk activates it by itself next time it's online"
   ],
-  "length": 2811231,
-  "ed_signature": "GcaQTUf9ElRR0k1f8HG8b70imjU9idLelm2hCXGKsVpUYgdQpbPApgqu8qnaomLot8q4NE7A/pkNZWra5HbDAQ==",
-  "date": "Wed, 02 Dec 2026 07:46:15 +0000"
+  "length": 2880610,
+  "ed_signature": "uWn/VV3SnfS4uEXbBuZV5iHg+4exMv8WwuY2M5FvcXLQXVNUg9+QdU8+ZAUZnvP1Z5NqsgMpzhFJxg4y6F6HBQ==",
+  "date": "Wed, 02 Dec 2026 09:26:47 +0000"
 }
