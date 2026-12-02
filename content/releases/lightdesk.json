@@ -1,14 +1,12 @@
 {
-  "version": "0.4.5",
-  "build": "69",
+  "version": "0.4.6",
+  "build": "72",
   "min_macos": "13.0",
-  "summary": "A licence now works on up to 3 of your Macs.",
+  "summary": "Tags only go on photos that are selected.",
   "notes": [
-    "Entering your key activates it on that Mac, which needs the internet once. After that Lightdesk works offline as before",
-    "Moving to a new Mac? Choose Lightdesk › Licence… › Deactivate this Mac on the old one, or free it up from Find your licence key on lightdesk.co",
-    "If you already have a key, there's nothing to do: Lightdesk activates it by itself next time it's online"
+    "Clicking empty space and then pressing a tag key no longer tags the photo you had selected before. The same goes for Move to Bin, Rename, Copy, Move and Reveal in Finder: with nothing selected, they do nothing"
   ],
-  "length": 2880610,
-  "ed_signature": "uWn/VV3SnfS4uEXbBuZV5iHg+4exMv8WwuY2M5FvcXLQXVNUg9+QdU8+ZAUZnvP1Z5NqsgMpzhFJxg4y6F6HBQ==",
-  "date": "Wed, 02 Dec 2026 09:26:47 +0000"
+  "length": 2881518,
+  "ed_signature": "0z6CDIAkbN4D01DSjbi7SKYgazzxsHLLcLDg8jly76RliNqRQJrEzuc72IiWzrkIh7xuDFP+2H2s3B18gwJ/BQ==",
+  "date": "Wed, 02 Dec 2026 09:52:22 +0000"
 }
