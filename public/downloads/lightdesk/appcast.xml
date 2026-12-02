@@ -6,13 +6,13 @@
     <description>Updates for Lightdesk</description>
     <language>en</language>
     <item>
-      <title>Lightdesk 0.4.2</title>
-      <pubDate>Tue, 01 Dec 2026 19:47:32 +0000</pubDate>
-      <sparkle:version>61</sparkle:version>
-      <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
+      <title>Lightdesk 0.4.3</title>
+      <pubDate>Wed, 02 Dec 2026 07:15:56 +0000</pubDate>
+      <sparkle:version>63</sparkle:version>
+      <sparkle:shortVersionString>0.4.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Lightdesk offers to move itself into Applications.</p><ul><li>Opened straight from the download, or from anywhere but Applications, Lightdesk offers to move itself there in one click, so it&#x27;s easy to find and can keep itself up to date</li><li>The download from lightdesk.co is now a disk image: open it and drag Lightdesk into Applications</li></ul>]]></description>
-      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.4.2.zip" length="2771545" type="application/octet-stream" sparkle:edSignature="MtgPTY1JYI9NkcUjNi4PQM7VGu2LHSoYrd1J7rtV8d8nOybj45In5ObPx2dEXAXpFRebRp1J2SLXIYoqm+z9DQ=="/>
+      <description><![CDATA[<p>Tagged photos are outlined in their colour.</p><ul><li>In the thumbnails, a tagged photo&#x27;s whole tile gets a fine line in its tag colour. Selected, it keeps the line, with a white one just inside it</li><li>In full view, the same fine line runs round the whole viewer, so you can see the tag at any zoom. The filmstrip outlines tagged photos too</li></ul>]]></description>
+      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.4.3.zip" length="2779667" type="application/octet-stream" sparkle:edSignature="x8prGBhRgZwij48JzuXeJPFjg+NBR55UmRP6w0JYml3AkiIwlr9vP34AeG3zRZnZ4fNbUgw8teMCwEHC8kXWBg=="/>
     </item>
   </channel>
 </rss>
