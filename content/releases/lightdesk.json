@@ -1,18 +1,15 @@
 {
-  "version": "0.5.0",
-  "build": "91",
+  "version": "0.5.1",
+  "build": "92",
   "min_macos": "13.0",
-  "summary": "Nikon, Sony and Fujifilm RAWs, as quick and sharp as Canon's.",
+  "summary": "Import straight into a folder you've already made.",
   "notes": [
-    "Lightdesk now shows the full-size preview Nikon and recent Sony cameras keep inside their RAW files, so photos appear straight away and are sharp at 100%. Nikon's high-efficiency NEFs (Z8, Z6III) show now too",
-    "Fujifilm RAFs show straight away from the camera's own preview, the X-T5 and X-H2 included, with their capture times and camera details",
-    "Zoom in on a photo whose camera keeps only a small preview (older Sony bodies, Fujifilm) and Lightdesk develops the whole photo, when macOS knows the camera",
-    "A photo opened straight into full view shows when it was taken in the Info panel, not the file's date",
-    "Photos that arrive in a folder while it's still loading no longer stop the rest getting their capture times and tags",
-    "Moving photos: if a photo can't move, its tag file and RAW or JPEG partner stay with it, and Cancel finishes the photo in hand first",
-    "Send to Lightroom lists each Lightroom once, even with an old copy on another drive"
+    "In the Import window, untick \"Make a new folder for this shoot\" and the photos go straight into the folder you choose, like a job's Stills › RAW folder, and the backup's too. Lightdesk remembers which way you like it",
+    "If that folder last had photos more than two days ago, Import says so, so a new shoot doesn't land in the last one's folder by mistake",
+    "Fixed: after renaming (twice in a row, with Undo, or in Finder) a thumbnail could show the photo or clip that had that name before. Pictures now always come from the file that has the name now",
+    "A new tab (⌘T) opens blank, ready for a folder: drag one in from Finder, click Open Folder…, or pick one in the sidebar. Dropping photos opens their folder with them picked out"
   ],
-  "length": 3046242,
-  "ed_signature": "miN0Uj4bZ9sahy4f1VkTViczwp8AX2Z6e84sRu8yKqM+sruN0/2FQ5c1s6uM4vmMo1ryE1q7iZPZBqfmkrQ/Cw==",
-  "date": "Thu, 03 Dec 2026 14:24:07 +0000"
+  "length": 3085217,
+  "ed_signature": "mm1+gpVxXIx03+ItTtyKAFbZlkZEDQBBEmF7BoZvu0NLVlFbYPkTZ9OGiQpHNrWH51xKJZHmtgawh97KWBaDDA==",
+  "date": "Thu, 03 Dec 2026 17:00:06 +0000"
 }
