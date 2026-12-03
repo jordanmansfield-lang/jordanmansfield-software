@@ -6,13 +6,13 @@
     <description>Updates for Lightdesk</description>
     <language>en</language>
     <item>
-      <title>Lightdesk 0.4.9</title>
-      <pubDate>Thu, 03 Dec 2026 10:47:21 +0000</pubDate>
-      <sparkle:version>86</sparkle:version>
-      <sparkle:shortVersionString>0.4.9</sparkle:shortVersionString>
+      <title>Lightdesk 0.5.0</title>
+      <pubDate>Thu, 03 Dec 2026 14:24:07 +0000</pubDate>
+      <sparkle:version>91</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Send your picks straight to Lightroom.</p><ul><li>File › Send to Lightroom (⇧⌘L), also when you right-click a photo: Lightroom opens its Import window with just the photos you selected. Your colour tags come with RAW files, in their .xmp files</li><li>If you have Lightroom Classic and Lightroom, Lightdesk asks which one the first time. You can change it in Lightdesk › Settings</li></ul>]]></description>
-      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.4.9.zip" length="2929588" type="application/octet-stream" sparkle:edSignature="l0SRiYvsfvZK7QciC342daJRwiWW0BqgOSuYMp61P5n2pv+baQQU4REcb9UiQ4beJDXHp1PyMnnCjvAd0DLvBw=="/>
+      <description><![CDATA[<p>Nikon, Sony and Fujifilm RAWs, as quick and sharp as Canon&#x27;s.</p><ul><li>Lightdesk now shows the full-size preview Nikon and recent Sony cameras keep inside their RAW files, so photos appear straight away and are sharp at 100%. Nikon&#x27;s high-efficiency NEFs (Z8, Z6III) show now too</li><li>Fujifilm RAFs show straight away from the camera&#x27;s own preview, the X-T5 and X-H2 included, with their capture times and camera details</li><li>Zoom in on a photo whose camera keeps only a small preview (older Sony bodies, Fujifilm) and Lightdesk develops the whole photo, when macOS knows the camera</li><li>A photo opened straight into full view shows when it was taken in the Info panel, not the file&#x27;s date</li><li>Photos that arrive in a folder while it&#x27;s still loading no longer stop the rest getting their capture times and tags</li><li>Moving photos: if a photo can&#x27;t move, its tag file and RAW or JPEG partner stay with it, and Cancel finishes the photo in hand first</li><li>Send to Lightroom lists each Lightroom once, even with an old copy on another drive</li></ul>]]></description>
+      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.5.0.zip" length="3046242" type="application/octet-stream" sparkle:edSignature="miN0Uj4bZ9sahy4f1VkTViczwp8AX2Z6e84sRu8yKqM+sruN0/2FQ5c1s6uM4vmMo1ryE1q7iZPZBqfmkrQ/Cw=="/>
     </item>
   </channel>
 </rss>

@@ -1,13 +1,18 @@
 {
-  "version": "0.4.9",
-  "build": "86",
+  "version": "0.5.0",
+  "build": "91",
   "min_macos": "13.0",
-  "summary": "Send your picks straight to Lightroom.",
+  "summary": "Nikon, Sony and Fujifilm RAWs, as quick and sharp as Canon's.",
   "notes": [
-    "File › Send to Lightroom (⇧⌘L), also when you right-click a photo: Lightroom opens its Import window with just the photos you selected. Your colour tags come with RAW files, in their .xmp files",
-    "If you have Lightroom Classic and Lightroom, Lightdesk asks which one the first time. You can change it in Lightdesk › Settings"
+    "Lightdesk now shows the full-size preview Nikon and recent Sony cameras keep inside their RAW files, so photos appear straight away and are sharp at 100%. Nikon's high-efficiency NEFs (Z8, Z6III) show now too",
+    "Fujifilm RAFs show straight away from the camera's own preview, the X-T5 and X-H2 included, with their capture times and camera details",
+    "Zoom in on a photo whose camera keeps only a small preview (older Sony bodies, Fujifilm) and Lightdesk develops the whole photo, when macOS knows the camera",
+    "A photo opened straight into full view shows when it was taken in the Info panel, not the file's date",
+    "Photos that arrive in a folder while it's still loading no longer stop the rest getting their capture times and tags",
+    "Moving photos: if a photo can't move, its tag file and RAW or JPEG partner stay with it, and Cancel finishes the photo in hand first",
+    "Send to Lightroom lists each Lightroom once, even with an old copy on another drive"
   ],
-  "length": 2929588,
-  "ed_signature": "l0SRiYvsfvZK7QciC342daJRwiWW0BqgOSuYMp61P5n2pv+baQQU4REcb9UiQ4beJDXHp1PyMnnCjvAd0DLvBw==",
-  "date": "Thu, 03 Dec 2026 10:47:21 +0000"
+  "length": 3046242,
+  "ed_signature": "miN0Uj4bZ9sahy4f1VkTViczwp8AX2Z6e84sRu8yKqM+sruN0/2FQ5c1s6uM4vmMo1ryE1q7iZPZBqfmkrQ/Cw==",
+  "date": "Thu, 03 Dec 2026 14:24:07 +0000"
 }
