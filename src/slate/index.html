@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sl-top">
+    <div class="sl-status">
+      <div class="sl-dot" id="sl-dot"></div>
+      <span id="sl-statusText">Looking for Slate Helper…</span>
+    </div>
+    <div class="sl-btn" id="sl-openHelper" title="Start the Slate Helper app (it does the listening)">Open</div>
+  </div>
+
+  <div class="sl-update sl-hidden" id="sl-update">
+    <span id="sl-updateText">A new version of Slate is available</span>
+    <div class="sl-update-actions">
+      <div class="sl-btn sl-btn-solid" id="sl-updateGet">Download</div>
+      <div class="sl-btn" id="sl-updateDismiss">Later</div>
+    </div>
+  </div>
+
+  <div class="sl-summary" id="sl-summary">&nbsp;</div>
+
+  <div class="sl-block">
+    <div class="sl-label sl-label-gap">REFERENCE TRACK</div>
+    <div class="sl-refs" id="sl-refs"></div>
+    <div class="sl-refinfo" id="sl-refInfo">&nbsp;</div>
+  </div>
+
+  <div class="sl-progress" id="sl-progress">&nbsp;</div>
+  <div class="sl-primary sl-off" id="sl-sync">Select clips to sync</div>
+
+  <div class="sl-message" id="sl-message"></div>
+  <div class="sl-report" id="sl-report"></div>
+
+  <div class="sl-foot" id="sl-foot">Slate</div>
+
+  <script src="plan.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

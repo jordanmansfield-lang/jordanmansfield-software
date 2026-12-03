@@ -11,6 +11,13 @@
   <key>CFBundleVersion</key><string>__VERSION__</string>
   <key>LSMinimumSystemVersion</key><string>12.0</string>
   <key>LSUIElement</key><true/>
+  <key>CFBundleURLTypes</key>
+  <array>
+    <dict>
+      <key>CFBundleURLName</key><string>dev.jordanmansfield.slatehelper</string>
+      <key>CFBundleURLSchemes</key><array><string>slatehelper</string></array>
+    </dict>
+  </array>
   <key>NSHumanReadableCopyright</key><string>Jordan Mansfield</string>
 </dict>
 </plist>

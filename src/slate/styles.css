@@ -1,0 +1,273 @@
+/* Slate — monochrome, minimal. Same rules as Tonal:
+   written for Premiere's UXP layout engine, so every box gets an explicit
+   width and display, no CSS grid, no :not(), no text-transform, no native
+   <button> styling. All classes are prefixed sl- so nothing collides with
+   host styles. */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #1d1d1d;
+  color: #d6d6d6;
+  font-family: sans-serif;
+  font-size: 11px;
+}
+body { padding: 0 14px 14px 14px; }
+
+.sl-block, .sl-row-head, .sl-track, .sl-seg, .sl-secondary, .sl-diag, .sl-primary, .sl-preview, .sl-message, .sl-toggle, .sl-presets {
+  width: 100%;
+}
+
+/* ---------- top bar ---------- */
+.sl-top {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 12px 0 10px 0;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: #2c2c2c;
+  margin-bottom: 6px;
+}
+.sl-status { display: flex; flex-direction: row; align-items: center; flex: 1; }
+.sl-dot {
+  width: 6px; height: 6px; border-radius: 3px;
+  background-color: #555;
+  margin-right: 8px;
+}
+.sl-dot.sl-on { background-color: #e8e8e8; }
+.sl-dot.sl-warn { background-color: #8a8a8a; }
+#sl-statusText { color: #9a9a9a; }
+
+/* ---------- small buttons ---------- */
+.sl-btn {
+  color: #9a9a9a;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #3a3a3a;
+  border-radius: 3px;
+  padding: 3px 8px;
+  font-size: 10px;
+}
+.sl-btn:hover { color: #eeeeee; border-color: #5a5a5a; }
+.sl-btn.sl-active { color: #111111; background-color: #d8d8d8; border-color: #d8d8d8; }
+.sl-btn.sl-off { color: #555555; border-color: #2c2c2c; }
+.sl-btn-solid { background-color: #e8e8e8; color: #111111; border-color: #e8e8e8; }
+.sl-btn-solid:hover { background-color: #ffffff; color: #000000; border-color: #ffffff; }
+
+/* ---------- blocks ---------- */
+.sl-block {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 0 4px 0;
+}
+.sl-label { font-size: 10px; letter-spacing: 1.6px; color: #8d8d8d; }
+.sl-label-gap { margin-bottom: 8px; }
+
+/* segmented In / Out */
+.sl-seg {
+  display: flex;
+  flex-direction: row;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #3a3a3a;
+  border-radius: 3px;
+}
+.sl-seg-item {
+  flex: 1;
+  text-align: center;
+  padding: 6px 0;
+  color: #8a8a8a;
+}
+.sl-seg-item:hover { color: #eeeeee; }
+.sl-seg-item.sl-active { background-color: #e2e2e2; color: #111111; }
+
+/* speed slider */
+.sl-row-head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.sl-right { display: flex; flex-direction: row; align-items: center; justify-content: flex-end; }
+.sl-value {
+  width: 40px;
+  text-align: right;
+  color: #f0f0f0;
+  font-family: monospace;
+  font-size: 12px;
+}
+.sl-value-input {
+  width: 52px;
+  text-align: right;
+  font-family: monospace;
+  font-size: 11px;
+}
+.sl-unit { color: #6f6f6f; margin-left: 5px; font-size: 10px; }
+
+.sl-track {
+  display: flex;
+  position: relative;
+  height: 16px;
+}
+.sl-line {
+  position: absolute;
+  left: 0; top: 7px;
+  width: 100%;
+  height: 2px;
+  border-radius: 1px;
+  background-color: #3a3a3a;
+}
+.sl-fill {
+  position: absolute;
+  left: 0;
+  top: 7px;
+  height: 2px;
+  background-color: #e6e6e6;
+}
+.sl-thumb {
+  position: absolute;
+  top: 3px;
+  width: 10px; height: 10px;
+  margin-left: -5px;
+  border-radius: 5px;
+  background-color: #f2f2f2;
+}
+
+.sl-presets {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+.sl-preset {
+  color: #6a6a6a;
+  font-family: monospace;
+  font-size: 10px;
+  padding: 2px 4px;
+}
+.sl-preset:hover { color: #e8e8e8; }
+.sl-preset.sl-active { color: #f0f0f0; }
+
+/* what the first selected clip will do */
+.sl-preview {
+  padding: 10px 0 12px 0;
+  color: #9a9a9a;
+  font-family: monospace;
+  font-size: 10px;
+}
+
+/* the main action */
+.sl-primary {
+  display: flex;
+  justify-content: center;
+  padding: 9px 0;
+  border-radius: 3px;
+  background-color: #e8e8e8;
+  color: #111111;
+  font-size: 12px;
+  text-align: center;
+}
+.sl-primary:hover { background-color: #ffffff; color: #000000; }
+.sl-primary.sl-off { background-color: #2a2a2a; color: #666666; }
+.sl-primary.sl-busy { background-color: #8c8c8c; color: #1a1a1a; }
+
+.sl-secondary {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+.sl-btn-wide {
+  flex: 1;
+  text-align: center;
+  padding: 6px 0;
+}
+#sl-refit { margin-right: 4px; }
+#sl-remove { margin-left: 4px; }
+
+/* apply-on-select toggle */
+.sl-toggle {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top-width: 1px;
+  border-top-style: solid;
+  border-top-color: #2a2a2a;
+  color: #9a9a9a;
+}
+.sl-toggle:hover { color: #e8e8e8; }
+.sl-check {
+  width: 10px; height: 10px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #5a5a5a;
+  border-radius: 2px;
+  margin-right: 8px;
+}
+.sl-toggle.sl-active { color: #eeeeee; }
+.sl-toggle.sl-active .sl-check { background-color: #e8e8e8; border-color: #e8e8e8; }
+
+.sl-message {
+  margin-top: 12px;
+  color: #8c8c8c;
+  font-size: 10px;
+}
+
+/* ---------- update notice ---------- */
+.sl-update {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 12px;
+  margin: 6px 0 4px 0;
+  border-width: 1px;
+  border-style: solid;
+  border-color: #3a3a3a;
+  border-radius: 4px;
+  color: #d8d8d8;
+}
+.sl-update-actions { display: flex; flex-direction: row; margin-top: 8px; }
+.sl-update-actions .sl-btn { margin-right: 6px; }
+
+/* ---------- diagnostics ---------- */
+.sl-diag { display: flex; flex-direction: column; margin-top: 14px; }
+.sl-diag-head {
+  display: flex; flex-direction: row; align-items: center; justify-content: space-between;
+  width: 100%;
+  color: #7a7a7a; margin-bottom: 6px;
+}
+#sl-diagText {
+  width: 100%;
+  height: 240px;
+  font-family: monospace;
+  font-size: 10px;
+}
+
+.sl-foot { margin-top: 16px; color: #4a4a4a; font-size: 9px; text-align: center; }
+.sl-hidden { display: none; }
+
+/* ---------- Slate ---------- */
+.sl-summary { padding: 12px 0 4px 0; color: #9a9a9a; width: 100%; }
+.sl-refs { display: flex; flex-direction: row; flex-wrap: wrap; width: 100%; }
+.sl-chip {
+  color: #8a8a8a;
+  border-width: 1px; border-style: solid; border-color: #3a3a3a; border-radius: 3px;
+  padding: 4px 8px; margin: 0 4px 4px 0;
+  font-family: monospace; font-size: 10px;
+}
+.sl-chip:hover { color: #eeeeee; border-color: #5a5a5a; }
+.sl-chip.sl-active { background-color: #e2e2e2; border-color: #e2e2e2; color: #111111; }
+.sl-refinfo { color: #6f6f6f; font-size: 10px; margin-top: 4px; width: 100%; }
+.sl-progress { padding: 10px 0 2px 0; color: #9a9a9a; font-family: monospace; font-size: 10px; width: 100%; }
+.sl-report { display: flex; flex-direction: column; margin-top: 10px; width: 100%; }
+.sl-line { display: flex; flex-direction: row; padding: 3px 0; color: #d6d6d6; font-size: 10px; width: 100%; }
+.sl-line.sl-dim { color: #7a7a7a; }
+.sl-mark { width: 14px; }
+.sl-name { width: 96px; overflow: hidden; font-family: monospace; }
+.sl-what { flex: 1; }
+.sl-top .sl-btn { margin-left: 6px; }

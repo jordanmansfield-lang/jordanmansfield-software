@@ -699,6 +699,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         rebuildMenu()
     }
 
+    // Slate opens slatehelper://open to start the app; nothing else to do once it's running.
+    func application(_ application: NSApplication, open urls: [URL]) {}
+
     private func rebuildMenu() {
         let menu = NSMenu()
         menu.addItem(disabled("Slate Helper \(VERSION)"))
