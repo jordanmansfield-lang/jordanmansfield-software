@@ -390,7 +390,7 @@ function report(plan, errors, skipped, groups, ref, undoSteps) {
   const good = moved.length + plan.inSync.length;
   const bad = lines.length - good;
   let text = plural(good, "clip") + " in sync with " + ref + (bad ? " · " + bad + " left alone" : "") + ".";
-  if (moved.length) text += " Cmd+Z " + (undoSteps > 1 ? undoSteps + " times undoes" : "undoes") + " it.";
+  if (undoSteps) text += " To undo: Cmd+Z" + (undoSteps === 2 ? " twice" : undoSteps > 2 ? " " + undoSteps + " times" : "") + ".";
   if (errors.get("")) text = errors.get("") + ". " + text;
   message(text);
 }
@@ -440,7 +440,7 @@ function render() {
   list.innerHTML = "";
   for (const [kind, name, what] of state.lastReport) {
     const row = document.createElement("div");
-    row.className = "sl-line" + (kind === "ok" ? "" : " sl-dim");
+    row.className = "sl-row" + (kind === "ok" ? "" : " sl-faint");
     const a = document.createElement("span"); a.className = "sl-mark"; a.textContent = kind === "ok" ? "✓" : "–";
     const b = document.createElement("span"); b.className = "sl-name"; b.textContent = name;
     const c = document.createElement("span"); c.className = "sl-what"; c.textContent = what;
