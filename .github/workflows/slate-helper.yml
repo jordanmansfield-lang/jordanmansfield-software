@@ -9,6 +9,9 @@ on:
       - ".github/workflows/slate-helper.yml"
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: macos-latest
@@ -36,3 +39,15 @@ jobs:
             src/slate-helper/build.log
             src/slate-helper/test.log
           if-no-files-found: ignore
+
+      - name: Keep the tested app on the branch
+        if: success() && github.ref != 'refs/heads/main'
+        run: |
+          mkdir -p src/slate-helper/dist
+          cp src/slate-helper/SlateHelper.zip src/slate-helper/test.log src/slate-helper/dist/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/slate-helper/dist
+          git commit -m "Slate Helper build ${GITHUB_SHA::7} [skip ci]" || exit 0
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
