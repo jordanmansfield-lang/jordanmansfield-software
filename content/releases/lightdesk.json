@@ -1,12 +1,13 @@
 {
-  "version": "0.4.8",
-  "build": "83",
+  "version": "0.4.9",
+  "build": "86",
   "min_macos": "13.0",
-  "summary": "Shift-click and Shift-arrows pick up where you left off after full view.",
+  "summary": "Send your picks straight to Lightroom.",
   "notes": [
-    "Open a selection in full view, look through it and go back to thumbnails: Shift-click and Shift-arrows now grow or shrink the selection from its last photo, as before you opened it, not from the photo you were last looking at"
+    "File › Send to Lightroom (⇧⌘L), also when you right-click a photo: Lightroom opens its Import window with just the photos you selected. Your colour tags come with RAW files, in their .xmp files",
+    "If you have Lightroom Classic and Lightroom, Lightdesk asks which one the first time. You can change it in Lightdesk › Settings"
   ],
-  "length": 2883932,
-  "ed_signature": "7TYkXUxeGcYw3eiaMsM9GOM7CCaQczqXnQTMP6iYDHCszYUB9yazwLU1mQtRtjmHYkF4nQXLqJkCr3THKYHOCw==",
-  "date": "Wed, 02 Dec 2026 14:02:45 +0000"
+  "length": 2929588,
+  "ed_signature": "l0SRiYvsfvZK7QciC342daJRwiWW0BqgOSuYMp61P5n2pv+baQQU4REcb9UiQ4beJDXHp1PyMnnCjvAd0DLvBw==",
+  "date": "Thu, 03 Dec 2026 10:47:21 +0000"
 }
