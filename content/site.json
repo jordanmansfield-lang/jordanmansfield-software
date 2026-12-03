@@ -415,7 +415,8 @@
         "I’m a wedding photographer, and I come home from a wedding with thousands of photos. I built Lightdesk when the photo viewer I used moved to a subscription, to make the hours after a shoot quicker: get the card off safely, look through every frame, tag the selects, and move on.",
         "It starts with the card. Lightdesk copies a card to your Mac and a backup drive at the same time, reads every copy back and checks it against the card before keeping it, and never overwrites anything. Put the card back in after shooting more and only the new photos are copied. Lightdesk never changes anything on the card.",
         "Speed comes first. Canon stores a full-size JPEG inside every CR2 and CR3, so Lightdesk shows that instead of developing the RAW, and loads the next few photos before you reach them. Thumbnails are saved, so a folder opens faster the second time.",
-        "Colour tags are saved in small .xmp files beside each photo, where Photo Mechanic and Lightroom keep theirs, so tags you’ve already made in Photo Mechanic show up straight away. Number keys 1 to 9 each give a colour, and you choose which."
+        "Colour tags are saved in small .xmp files beside each photo, where Photo Mechanic and Lightroom keep theirs, so tags you’ve already made in Photo Mechanic show up straight away. Number keys 1 to 9 each give a colour, and you choose which.",
+        "Then it hands over. The histogram shows blown highlights in red and lost shadows in blue, right on the photo, so you know which frames to let go. When the selects are picked, ⇧⌘L sends them to Lightroom’s Import window, or E opens them in whatever you edit with."
       ],
       "sections": [
         {
@@ -423,12 +424,12 @@
           "rows": [
             {
               "name": "Download",
-              "text": "Get the .zip using the button above.",
+              "text": "Get Lightdesk from lightdesk.co, using the button above.",
               "status": ""
             },
             {
               "name": "Install",
-              "text": "Double-click it, then drag Lightdesk into Applications.",
+              "text": "Open the disk image, then drag Lightdesk into Applications.",
               "status": ""
             },
             {
@@ -494,6 +495,11 @@
             {
               "name": "⇧⌘R",
               "text": "Rename one photo or a batch: your own words plus a sequence number or the end of the original name. ⌘Z undoes it.",
+              "status": "Both views"
+            },
+            {
+              "name": "⇧⌘L",
+              "text": "Send the selected photos to Lightroom’s Import window. Colour tags on RAW files come with them.",
               "status": "Both views"
             },
             {
