@@ -1,0 +1,29 @@
+making test audio…
+fft convolution max error 1.7763568394002505e-15
+excerpt rough: lag 123.4324 (true 123.4560) ratio 3.89 z 21.6
+excerpt fine: lag 123.45604 sharpness 577.7
+unrelated: ratio 1.01 z 5.4
+SELFTEST PASS
+match: lag 37.2268 ratio 4.964 z 25.04 CONFIDENT 
+[0/8] Listening to ZOOM0001.WAV
+[1/8] Listening to A001.m4a
+[2/8] Listening to A002.m4a
+[3/8] Listening to B001.wav
+[4/8] Listening to B002.m4a
+[5/8] Listening to UNRELATED.wav
+[6/8] Listening to missing.mp4
+[7/8] Matching 1 of 5
+[7/8] Matching 2 of 5
+[7/8] Matching 3 of 5
+[7/8] Matching 4 of 5
+[7/8] Matching 5 of 5
+[7/8] Matching 1 of 1 (pass 2)
+[8/8] Done
+
+c0: want 47.250 got 47.249974901269326 ratio 4.96 z 25.0 OK
+c1: want 225.600 got 225.5999450315243 ratio 4.34 z 33.3 OK
+c2: want 411.040 got 411.03997172474857 ratio 4.26 z 21.0 OK
+c3: want 565.500 got 565.4999734144501 ratio 4.6 z 30.0 OK
+unrelated placed: False OK
+missing file error: File not found (offline?) OK
+ALL PASS
