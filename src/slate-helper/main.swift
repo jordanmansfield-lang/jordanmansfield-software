@@ -191,6 +191,61 @@ final class FFT {
     }
 }
 
+extension FFT {
+    /// Phase-only cross-correlation: out[k] peaks where b matches a shifted right by k samples.
+    func crossPhat(_ a: (re: [Double], im: [Double]), _ b: (re: [Double], im: [Double])) -> [Double] {
+        let h = n / 2
+        var re = [Double](repeating: 0, count: h), im = [Double](repeating: 0, count: h)
+        re[0] = a.re[0] * b.re[0] >= 0 ? 1 : -1      // DC (real only)
+        im[0] = a.im[0] * b.im[0] >= 0 ? 1 : -1      // Nyquist (real only)
+        for k in 1..<h {
+            let r = a.re[k] * b.re[k] + a.im[k] * b.im[k]          // conj(a) · b
+            let i = a.re[k] * b.im[k] - a.im[k] * b.re[k]
+            let m = (r * r + i * i).squareRoot() + 1e-12
+            re[k] = r / m; im[k] = i / m
+        }
+        var out = [Double](repeating: 0, count: n)
+        re.withUnsafeMutableBufferPointer { rp in
+            im.withUnsafeMutableBufferPointer { ip in
+                var split = DSPDoubleSplitComplex(realp: rp.baseAddress!, imagp: ip.baseAddress!)
+                vDSP_fft_zripD(setup, &split, 1, log2n, FFTDirection(FFT_INVERSE))
+                out.withUnsafeMutableBufferPointer { op in
+                    op.baseAddress!.withMemoryRebound(to: DSPDoubleComplex.self, capacity: h) {
+                        vDSP_ztocD(&split, 1, $0, 2, vDSP_Length(h))
+                    }
+                }
+            }
+        }
+        return out
+    }
+}
+
+/// Sample-accurate shift of `clip` inside `segment` (which starts `pad` seconds before
+/// the clip's rough position). Returns (shift seconds relative to the rough position, sharpness).
+func fineShift(clip: [Float], segment: [Float], pad: Double) -> (Double, Double)? {
+    let maxShift = Int(pad * SR)
+    if clip.count < Int(SR) || segment.count < clip.count + maxShift { return nil }
+    let f = FFT(size: clip.count + segment.count)
+    let c = f.crossPhat(f.forward(clip.map { Double($0) }), f.forward(segment.map { Double($0) }))
+    let span = min(2 * maxShift, segment.count - clip.count)
+    var best = 0
+    for k in 0...span where c[k] > c[best] { best = k }
+    var absVals = (0...span).map { abs(c[$0]) }
+    absVals.sort()
+    let noise = absVals[absVals.count / 2] * 1.4826 + 1e-12
+    var frac = 0.0
+    if best > 0 && best < span {
+        let y0 = c[best - 1], y1 = c[best], y2 = c[best + 1]
+        let d = y0 - 2 * y1 + y2
+        if d < 0 { frac = 0.5 * (y0 - y2) / d }
+    }
+    return ((Double(best) + frac) / SR - pad, c[best] / noise)
+}
+
+let FINE_PAD = 0.1          // search ±100 ms around the rough match
+let FINE_WINDOW = 20.0      // seconds of audio compared
+let FINE_MIN_SHARPNESS = 15.0
+
 struct Match { let lag: Double; let peak: Double; let ratio: Double; let z: Double
     var confident: Bool { ratio >= MIN_RATIO && z >= MIN_Z }
 }
@@ -350,7 +405,12 @@ final class Solver {
                     let ov = min(cEnd, p.start + Double(feats[id]!.count) / FPS) - max(t, p.start)
                     if ov > bestOv { bestOv = ov; via = id }
                 }
-                placed[c.id] = (t, via, m.ratio, m.z)
+                var tFinal = t
+                if let v = clips.first(where: { $0.id == via }), let pv = placed[via],
+                   let shift = refine(c, at: t, via: v, viaAt: pv.start, feats: feats[c.id]!) {
+                    tFinal = t + shift
+                }
+                placed[c.id] = (tFinal, via, m.ratio, m.z)
                 newly.append(c)
             }
             if newly.isEmpty { break }
@@ -364,6 +424,36 @@ final class Solver {
             else if feats[c.id] != nil { results.append(ClipResult(id: c.id, placed: false, start: c.start, ratio: 0, z: 0, via: "")) }
         }
         return (results, errors)
+    }
+}
+
+extension Solver {
+    /// Lines up the real waveforms around the rough match. Returns the correction in seconds,
+    /// or nil when the waveforms don't agree clearly enough (then the rough match stands).
+    func refine(_ c: ClipJob, at t: Double, via v: ClipJob, viaAt tv: Double, feats f: [Double]) -> Double? {
+        let cDur = Double(f.count) / FPS
+        let vDur = max(0, v.outPoint - v.inPoint)
+        let o0 = max(t, tv) + FINE_PAD, o1 = min(t + cDur, tv + (vDur > 0 ? vDur : cDur)) - FINE_PAD
+        if o1 - o0 < 2 { return nil }
+        let w = min(FINE_WINDOW, o1 - o0)
+        // the busiest stretch of the overlap (most onsets), in 1 s steps
+        var bestStart = o0, bestScore = -Double.infinity
+        var s = o0
+        while s + w <= o1 + 1e-9 {
+            let a = Int((s - t) * FPS), b = min(f.count, Int((s + w - t) * FPS))
+            var score = 0.0
+            if a < b { for k in a..<b { score += max(0, f[k]) } }
+            if score > bestScore { bestScore = score; bestStart = s }
+            s += 1
+        }
+        let cFrom = c.inPoint + (bestStart - t)
+        let vFrom = v.inPoint + (bestStart - tv) - FINE_PAD
+        guard let clipAudio = try? decodeAudio(path: c.path, from: cFrom, to: cFrom + w),
+              let segment = try? decodeAudio(path: v.path, from: max(0, vFrom), to: vFrom + w + 2 * FINE_PAD),
+              vFrom >= 0 else { return nil }
+        guard let r = fineShift(clip: clipAudio, segment: segment, pad: FINE_PAD) else { return nil }
+        if r.1 < FINE_MIN_SHARPNESS || abs(r.0) > 0.05 { return nil }
+        return r.0
     }
 }
 
@@ -432,8 +522,15 @@ func selfTest() -> Bool {
     }
     let R = Reference(features(ref))
     if let m = R.match(features(clip)) {
-        print(String(format: "excerpt: lag %.4f (true %.4f) ratio %.2f z %.1f", m.lag, trueStart, m.ratio, m.z))
-        if !m.confident || abs(m.lag - trueStart) > 0.02 { ok = false; print("FAIL excerpt") }
+        print(String(format: "excerpt rough: lag %.4f (true %.4f) ratio %.2f z %.1f", m.lag, trueStart, m.ratio, m.z))
+        if !m.confident || abs(m.lag - trueStart) > 0.05 { ok = false; print("FAIL excerpt rough") }
+        let from = Int((m.lag - FINE_PAD) * SR)
+        let w = Int(FINE_WINDOW * SR)
+        if let r = fineShift(clip: Array(clip[0..<w]), segment: Array(ref[from..<(from + w + Int(2 * FINE_PAD * SR))]), pad: FINE_PAD) {
+            let fine = m.lag + r.0
+            print(String(format: "excerpt fine: lag %.5f sharpness %.1f", fine, r.1))
+            if r.1 < FINE_MIN_SHARPNESS || abs(fine - trueStart) > 0.002 { ok = false; print("FAIL excerpt fine") }
+        } else { ok = false; print("FAIL excerpt fine: none") }
     } else { ok = false; print("FAIL excerpt: no match") }
     let other = burst(Int(40 * SR), 77)
     if let m = R.match(features(other)) {

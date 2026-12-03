@@ -97,7 +97,7 @@ errs = {e["id"]: e["message"] for e in res["errors"]}
 for cid, want in expect.items():
     c = by_id.get(cid)
     got = c and c["placed"] and c["start"]
-    good = bool(got) and abs(got - want) < 0.02
+    good = bool(got) and abs(got - want) < 0.005
     print(f"{cid}: want {want:.3f} got {got} ratio {c and round(c['ratio'], 2)} z {c and round(c['z'], 1)} {'OK' if good else 'FAIL'}")
     ok &= good
 xp = by_id.get("x", {}).get("placed")
