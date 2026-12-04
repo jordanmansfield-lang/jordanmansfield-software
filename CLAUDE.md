@@ -5,7 +5,10 @@
 - Lightdesk's release data comes from the app's own repo (jordanmansfield-lang/sift): its CI writes
   `content/releases/lightdesk.json`, `public/downloads/lightdesk/Lightdesk-<version>.zip` (what the app's updater
   downloads), `Lightdesk-<version>.dmg` (the download people get, from 0.4.2) and
-  `public/downloads/lightdesk/appcast.xml` (the feed the app's updater reads). Don't hand-edit them.
+  `public/downloads/lightdesk/appcast.xml` (the feed the app's updater reads). Beta versions (from 0.5.3) also write
+  `content/releases/lightdesk-beta.json`, `public/downloads/lightdesk/beta/Lightdesk-<version>.zip` and `.dmg`, and
+  `public/downloads/lightdesk/appcast-beta.xml`, which lightdesk.co serves to licences ticked Beta (sift:
+  `scripts/site-release.py`). Don't hand-edit them.
 - Copy refers to release numbers through placeholders (`{tonal.version}`, `{tonal.file}`, `{dolly.version}` and so on,
   listed in `TOKENS` in `build.py`). Add a new placeholder there when a new plugin ships.
 - After changing `build.py` or `content/site.json`, run `python3 build.py` and commit `public/` too. The *Build site*
