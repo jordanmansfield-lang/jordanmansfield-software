@@ -1,15 +1,21 @@
 {
-  "version": "0.5.1",
-  "build": "92",
+  "version": "0.5.2",
+  "build": "93",
   "min_macos": "13.0",
-  "summary": "Import straight into a folder you've already made.",
+  "summary": "Lots of small fixes and polish, from a top-to-bottom check before launch.",
   "notes": [
-    "In the Import window, untick \"Make a new folder for this shoot\" and the photos go straight into the folder you choose, like a job's Stills › RAW folder, and the backup's too. Lightdesk remembers which way you like it",
-    "If that folder last had photos more than two days ago, Import says so, so a new shoot doesn't land in the last one's folder by mistake",
-    "Fixed: after renaming (twice in a row, with Undo, or in Finder) a thumbnail could show the photo or clip that had that name before. Pictures now always come from the file that has the name now",
-    "A new tab (⌘T) opens blank, ready for a folder: drag one in from Finder, click Open Folder…, or pick one in the sidebar. Dropping photos opens their folder with them picked out"
+    "A RAW and its JPEG now share one tag: tag either and both show it straight away, and renaming one renames both",
+    "With folders open in two tabs, each one keeps its own tags and capture times",
+    "The sidebar picks up folders made or removed since it last looked, like the new folder from an import",
+    "If the folder you last had open has gone (an unplugged card or drive), Lightdesk opens Pictures instead",
+    "⌘X, ⌘C and ⌘V work in every text box, like the licence key and new names",
+    "Copy, Move, Open and the File menu's photo commands grey out when there's nothing selected to act on",
+    "Hiding the Info panel or the filmstrip refits the photo, and dates in the Info panel follow your Mac's own style",
+    "The Import window counts photos, clips and other files separately, and its wording is clearer",
+    "Tagging in a folder you can't change says so, instead of quietly doing nothing",
+    "Plus a sidebar that keeps its width, tidier buttons, and an import history that copes with a full drive"
   ],
-  "length": 3085217,
-  "ed_signature": "mm1+gpVxXIx03+ItTtyKAFbZlkZEDQBBEmF7BoZvu0NLVlFbYPkTZ9OGiQpHNrWH51xKJZHmtgawh97KWBaDDA==",
-  "date": "Thu, 03 Dec 2026 17:00:06 +0000"
+  "length": 3120846,
+  "ed_signature": "hdYccfJBL5AkcT0sIhGCUQqIGOM9mQT+K64R5GMBP4fr/Jy8lChdyI0CkXu+AmQCr+4Lcwo6z126+oPh9cOeAw==",
+  "date": "Fri, 04 Dec 2026 13:05:14 +0000"
 }
