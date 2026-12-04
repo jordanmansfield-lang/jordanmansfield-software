@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Lightdesk</title>
+    <link>https://www.lightdesk.co</link>
+    <description>Updates for Lightdesk</description>
+    <language>en</language>
+    <item>
+      <title>Lightdesk 0.5.3</title>
+      <pubDate>Fri, 04 Dec 2026 17:28:30 +0000</pubDate>
+      <sparkle:version>94</sparkle:version>
+      <sparkle:shortVersionString>0.5.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Getting ready for beta versions.</p><ul><li>Licences picked to try new features early can now be offered beta versions of Lightdesk, as well as the regular ones</li><li>So it knows which to offer, Lightdesk tells lightdesk.co which licence is checking for updates, as a scrambled code: never your key or your email</li></ul>]]></description>
+      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.5.3.zip" length="3124160" type="application/octet-stream" sparkle:edSignature="9F2rhGNHMfF6iQoBItDwXr8KipYIV0A+TncAkodxT7pidwY+b1O6gF6NO/gRoIia142VXXxOvGbNDtfun6q+Dw=="/>
+    </item>
+  </channel>
+</rss>
