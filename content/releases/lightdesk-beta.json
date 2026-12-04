@@ -1,0 +1,16 @@
+{
+  "version": "0.5.4",
+  "build": "95",
+  "min_macos": "13.0",
+  "summary": "Manual sort: put your photos in your own order, then rename them in it.",
+  "notes": [
+    "Choose Manual in the Sort bar and drag photos into any order. A RAW and its JPEG move together",
+    "Dragging while another sort is on switches to Manual, starting from the order you were looking at",
+    "The order is saved with the folder, so it's still there next time. Photos added later go at the end",
+    "Rename (⇧⌘R) numbers your photos in this order, and the order stays after renaming",
+    "⌘Z puts a move back"
+  ],
+  "length": 3194853,
+  "ed_signature": "HvXGlD+rRCQjvR8Cqzcs8JNX9m+Fsq6pwabqAb8KuUFBU22hH2THs0a3zI47IjnCnmizYWirwLoH6K8sJYCqDg==",
+  "date": "Fri, 04 Dec 2026 17:43:36 +0000"
+}
