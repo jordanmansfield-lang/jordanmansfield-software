@@ -6,6 +6,15 @@
     <description>Updates for Lightdesk</description>
     <language>en</language>
     <item>
+      <title>Lightdesk 0.5.5</title>
+      <pubDate>Sat, 05 Dec 2026 10:08:35 +0000</pubDate>
+      <sparkle:version>96</sparkle:version>
+      <sparkle:shortVersionString>0.5.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Manual sort, and colour tags on JPEGs that Lightroom can read.</p><ul><li>Choose Manual in the Sort bar and drag photos into any order. A RAW and its JPEG move together</li><li>Rename (⇧⌘R) numbers your photos in that order. The order is saved with the folder, and ⌘Z puts a move back</li><li>Colour tags on JPEGs are now saved inside the photo, like Photo Mechanic does, and the old .xmp files beside them are tidied away. RAWs keep theirs</li><li>The Sort buttons are the same height as the rest of the toolbar</li></ul>]]></description>
+      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.5.5.zip" length="3287341" type="application/octet-stream" sparkle:edSignature="68VEcwyIjDwYHJdf+K3wrZARVLDpAsHoNS/7iAwenS/653stVjoL0X96/ioGUfuKmc3Rj9naj1zo/wwJ19tADA=="/>
+    </item>
+    <item>
       <title>Lightdesk 0.5.4</title>
       <pubDate>Fri, 04 Dec 2026 17:43:36 +0000</pubDate>
       <sparkle:version>95</sparkle:version>
@@ -13,15 +22,6 @@
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Manual sort: put your photos in your own order, then rename them in it.</p><ul><li>Choose Manual in the Sort bar and drag photos into any order. A RAW and its JPEG move together</li><li>Dragging while another sort is on switches to Manual, starting from the order you were looking at</li><li>The order is saved with the folder, so it&#x27;s still there next time. Photos added later go at the end</li><li>Rename (⇧⌘R) numbers your photos in this order, and the order stays after renaming</li><li>⌘Z puts a move back</li></ul>]]></description>
       <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/beta/Lightdesk-0.5.4.zip" length="3194853" type="application/octet-stream" sparkle:edSignature="HvXGlD+rRCQjvR8Cqzcs8JNX9m+Fsq6pwabqAb8KuUFBU22hH2THs0a3zI47IjnCnmizYWirwLoH6K8sJYCqDg=="/>
-    </item>
-    <item>
-      <title>Lightdesk 0.5.3</title>
-      <pubDate>Fri, 04 Dec 2026 17:28:30 +0000</pubDate>
-      <sparkle:version>94</sparkle:version>
-      <sparkle:shortVersionString>0.5.3</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Getting ready for beta versions.</p><ul><li>Licences picked to try new features early can now be offered beta versions of Lightdesk, as well as the regular ones</li><li>So it knows which to offer, Lightdesk tells lightdesk.co which licence is checking for updates, as a scrambled code: never your key or your email</li></ul>]]></description>
-      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.5.3.zip" length="3124160" type="application/octet-stream" sparkle:edSignature="9F2rhGNHMfF6iQoBItDwXr8KipYIV0A+TncAkodxT7pidwY+b1O6gF6NO/gRoIia142VXXxOvGbNDtfun6q+Dw=="/>
     </item>
   </channel>
 </rss>
