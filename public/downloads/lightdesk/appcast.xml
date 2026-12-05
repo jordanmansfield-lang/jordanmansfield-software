@@ -6,13 +6,13 @@
     <description>Updates for Lightdesk</description>
     <language>en</language>
     <item>
-      <title>Lightdesk 0.5.5</title>
-      <pubDate>Sat, 05 Dec 2026 10:08:35 +0000</pubDate>
-      <sparkle:version>96</sparkle:version>
-      <sparkle:shortVersionString>0.5.5</sparkle:shortVersionString>
+      <title>Lightdesk 0.5.6</title>
+      <pubDate>Sat, 05 Dec 2026 17:40:28 +0000</pubDate>
+      <sparkle:version>97</sparkle:version>
+      <sparkle:shortVersionString>0.5.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Manual sort, and colour tags on JPEGs that Lightroom can read.</p><ul><li>Choose Manual in the Sort bar and drag photos into any order. A RAW and its JPEG move together</li><li>Rename (⇧⌘R) numbers your photos in that order. The order is saved with the folder, and ⌘Z puts a move back</li><li>Colour tags on JPEGs are now saved inside the photo, like Photo Mechanic does, and the old .xmp files beside them are tidied away. RAWs keep theirs</li><li>The Sort buttons are the same height as the rest of the toolbar</li></ul>]]></description>
-      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.5.5.zip" length="3287341" type="application/octet-stream" sparkle:edSignature="68VEcwyIjDwYHJdf+K3wrZARVLDpAsHoNS/7iAwenS/653stVjoL0X96/ioGUfuKmc3Rj9naj1zo/wwJ19tADA=="/>
+      <description><![CDATA[<p>Star ratings, rotate, tabs inside the window, and safer saving all round.</p><ul><li>Stars: ⌥1 to ⌥5 gives the selected photos stars, and ⌥0 takes them away. Sort by Stars, or show only photos with so many stars. They&#x27;re saved where Lightroom and Photo Mechanic read them</li><li>Rotate with ] and [. The picture is never re-saved: a JPEG&#x27;s own setting changes, and a RAW&#x27;s rotation goes in its .xmp file</li><li>Tabs now open inside the window, under the toolbar. Drag them into any order. Closing the last one leaves the window open, ready for a folder</li><li>Drag photos from the grid onto a folder in the sidebar to move them there, or copy them if it&#x27;s on another drive. Hold ⌥ to copy, ⌘ to move</li><li>⌘Z now undoes tagging, stars, rotating and moving photos</li><li>Tagging a JPEG now leaves everything else in the file exactly as the camera wrote it. 0.5.5 dropped the camera maker&#x27;s own notes and the small preview inside the file; the picture itself was never changed</li><li>A copy or move cut short by a crash or a pulled drive can no longer be mistaken for the finished photo, and a rename cut short is put back next time the folder opens</li><li>Quitting while photos are being copied or moved asks first</li><li>Keyboard shortcuts work straight after clicking a folder in the sidebar</li></ul>]]></description>
+      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.5.6.zip" length="3550427" type="application/octet-stream" sparkle:edSignature="W+lrhajl60L+lLqx1AUJLa8f5V2HIWNSaQcJAJf1rMtmr/rPtKT1GUZyCwhcSZ4FGkG2E/vw45wIGusw8n6ICw=="/>
     </item>
   </channel>
 </rss>

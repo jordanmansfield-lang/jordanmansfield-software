@@ -1,6 +1,6 @@
 {
-  "version": "0.5.5",
-  "summary": "Manual sort, and colour tags on JPEGs that Lightroom can read.",
+  "version": "0.5.6",
+  "summary": "Star ratings, rotate, tabs inside the window, and safer saving all round.",
   "page": "https://jordanmansfield.dev/lightdesk.html",
-  "download": "https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.5.5.dmg"
+  "download": "https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.5.6.dmg"
 }

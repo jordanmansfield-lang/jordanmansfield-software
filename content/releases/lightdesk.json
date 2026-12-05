@@ -1,15 +1,20 @@
 {
-  "version": "0.5.5",
-  "build": "96",
+  "version": "0.5.6",
+  "build": "97",
   "min_macos": "13.0",
-  "summary": "Manual sort, and colour tags on JPEGs that Lightroom can read.",
+  "summary": "Star ratings, rotate, tabs inside the window, and safer saving all round.",
   "notes": [
-    "Choose Manual in the Sort bar and drag photos into any order. A RAW and its JPEG move together",
-    "Rename (⇧⌘R) numbers your photos in that order. The order is saved with the folder, and ⌘Z puts a move back",
-    "Colour tags on JPEGs are now saved inside the photo, like Photo Mechanic does, and the old .xmp files beside them are tidied away. RAWs keep theirs",
-    "The Sort buttons are the same height as the rest of the toolbar"
+    "Stars: ⌥1 to ⌥5 gives the selected photos stars, and ⌥0 takes them away. Sort by Stars, or show only photos with so many stars. They're saved where Lightroom and Photo Mechanic read them",
+    "Rotate with ] and [. The picture is never re-saved: a JPEG's own setting changes, and a RAW's rotation goes in its .xmp file",
+    "Tabs now open inside the window, under the toolbar. Drag them into any order. Closing the last one leaves the window open, ready for a folder",
+    "Drag photos from the grid onto a folder in the sidebar to move them there, or copy them if it's on another drive. Hold ⌥ to copy, ⌘ to move",
+    "⌘Z now undoes tagging, stars, rotating and moving photos",
+    "Tagging a JPEG now leaves everything else in the file exactly as the camera wrote it. 0.5.5 dropped the camera maker's own notes and the small preview inside the file; the picture itself was never changed",
+    "A copy or move cut short by a crash or a pulled drive can no longer be mistaken for the finished photo, and a rename cut short is put back next time the folder opens",
+    "Quitting while photos are being copied or moved asks first",
+    "Keyboard shortcuts work straight after clicking a folder in the sidebar"
   ],
-  "length": 3287341,
-  "ed_signature": "68VEcwyIjDwYHJdf+K3wrZARVLDpAsHoNS/7iAwenS/653stVjoL0X96/ioGUfuKmc3Rj9naj1zo/wwJ19tADA==",
-  "date": "Sat, 05 Dec 2026 10:08:35 +0000"
+  "length": 3550427,
+  "ed_signature": "W+lrhajl60L+lLqx1AUJLa8f5V2HIWNSaQcJAJf1rMtmr/rPtKT1GUZyCwhcSZ4FGkG2E/vw45wIGusw8n6ICw==",
+  "date": "Sat, 05 Dec 2026 17:40:28 +0000"
 }
