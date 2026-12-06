@@ -316,6 +316,163 @@
       ]
     },
     {
+      "slug": "gimbal",
+      "show": true,
+      "name": "Gimbal",
+      "display": "Gim*bal*",
+      "kind": "Premiere Pro plugin",
+      "short": "Stabilised slow motion, nested and ready, on every clip",
+      "tag": "Premiere",
+      "lede": "Warp Stabilizer and slow motion in Premiere Pro, on every clip at once.",
+      "meta": [
+        {
+          "label": "Works with",
+          "value": "Premiere Pro {gimbal.min_premiere} or later"
+        },
+        {
+          "label": "Version",
+          "value": "{gimbal.version}"
+        }
+      ],
+      "image": {
+        "src": "assets/gimbal-panel.jpg",
+        "alt": "The Gimbal panel: nest size 4K UHD, smoothness 10%, a Stabilise & nest button for 12 selected clips, and 4 of 12 nests stabilised"
+      },
+      "about_title": "What it does",
+      "body": [
+        "Premiere won’t let Warp Stabilizer and a speed change share a clip. The workaround is to stabilise the clip, nest it and slow the nest down instead: a handful of clicks and a wait for every slow-motion shot in a film.",
+        "Gimbal is a docked panel. Pick a nest size and a smoothness, select your clips and click once. Each clip gets its own sequence at its own frame rate, so slow motion uses every real frame, with Warp Stabilizer on the clip inside. The nest takes the clip’s place on the timeline with the same framing, ready for you to set its speed.",
+        "Gimbal hands Premiere one clip at a time to analyse while you carry on editing, so a big batch doesn’t stall. Change your mind later and it sets selected nests to a new smoothness, with no new analysis."
+      ],
+      "sections": [
+        {
+          "title": "Install",
+          "rows": [
+            {
+              "name": "Download",
+              "text": "Get the .ccx file using the button above.",
+              "status": ""
+            },
+            {
+              "name": "Install",
+              "text": "Quit Premiere, then double-click the file. Creative Cloud asks you to confirm. It warns you to only install plugins from sources you trust.",
+              "status": ""
+            },
+            {
+              "name": "Open",
+              "text": "In Premiere, choose Window → UXP Plugins → Gimbal, then dock the panel wherever suits you.",
+              "status": ""
+            },
+            {
+              "name": "Update",
+              "text": "When a new version is out, a notice appears in the panel. Download it and double-click the new file to replace the old one.",
+              "status": ""
+            }
+          ]
+        },
+        {
+          "title": "Good to know",
+          "rows": [
+            {
+              "name": "Nest toggle",
+              "text": "Leave “Insert and overwrite sequences as nests” switched on at the top left of the timeline. It’s on by default.",
+              "status": ""
+            },
+            {
+              "name": "Effects",
+              "text": "Effects already on a clip, such as Lumetri Color, stay behind rather than moving into the nest. Grade after stabilising, or grade the nest.",
+              "status": ""
+            },
+            {
+              "name": "Speed",
+              "text": "Clips you’ve already slowed down work too. Sped-up and reversed clips are skipped.",
+              "status": ""
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Download Gimbal {gimbal.version}",
+          "url": "{gimbal.file}",
+          "download": true
+        }
+      ]
+    },
+    {
+      "slug": "grip",
+      "show": true,
+      "name": "Grip",
+      "display": "Gr*ip*",
+      "kind": "Premiere Pro plugin",
+      "short": "One panel of one-click actions for Premiere chores",
+      "tag": "Premiere",
+      "lede": "One-click actions for the Premiere Pro jobs that take too many clicks.",
+      "meta": [
+        {
+          "label": "Works with",
+          "value": "Premiere Pro {grip.min_premiere} or later"
+        },
+        {
+          "label": "Version",
+          "value": "{grip.version}"
+        }
+      ],
+      "image": {
+        "src": "assets/grip-panel.jpg",
+        "alt": "The Grip panel: the Warp Stabilizer action set to Smooth motion at 10%, with a Stabilise 12 clips button"
+      },
+      "about_title": "What it does",
+      "body": [
+        "Some editing jobs take only a few clicks, but they come round hundreds of times a film. Grip is one docked panel that turns them into buttons.",
+        "Each action has its own settings, which it remembers, and a button that says exactly what it’s about to do to the selected clips. Every action checks its work: if Premiere ignores a setting, Grip tries again, and tells you if it still won’t take. New actions arrive as updates to the same panel."
+      ],
+      "sections": [
+        {
+          "title": "Actions",
+          "rows": [
+            {
+              "name": "Warp Stabilizer",
+              "text": "Adds Warp Stabilizer to the selected clips, with Smooth motion at the smoothness you pick, or No motion. Clips that already have it just get the new settings.",
+              "status": ""
+            }
+          ]
+        },
+        {
+          "title": "Install",
+          "rows": [
+            {
+              "name": "Download",
+              "text": "Get the .ccx file using the button above.",
+              "status": ""
+            },
+            {
+              "name": "Install",
+              "text": "Quit Premiere, then double-click the file. Creative Cloud asks you to confirm. It warns you to only install plugins from sources you trust.",
+              "status": ""
+            },
+            {
+              "name": "Open",
+              "text": "In Premiere, choose Window → UXP Plugins → Grip, then dock the panel wherever suits you.",
+              "status": ""
+            },
+            {
+              "name": "Update",
+              "text": "When a new version is out, a notice appears in the panel. Download it and double-click the new file to replace the old one.",
+              "status": ""
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Download Grip {grip.version}",
+          "url": "{grip.file}",
+          "download": true
+        }
+      ]
+    },
+    {
       "slug": "framesync",
       "show": true,
       "name": "FrameSync",

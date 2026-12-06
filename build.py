@@ -50,6 +50,27 @@ DOLLY = {
 }
 DOLLY_FILE = f"downloads/dolly/Dolly-{DOLLY['version']}.ccx"
 
+# ---------- Gimbal releases ----------
+# Warp Stabilizer + nest for slow motion. Source in src/gimbal (tests: node src/gimbal/dev/gimbal-tests.js).
+# Same routine as Tonal: drop Gimbal-<version>.ccx into public/downloads/gimbal/,
+# update these lines, run `python3 build.py`, commit and push.
+GIMBAL = {
+    "version": "1.0.2",
+    "summary": "",  # one short line shown in the panel's update notice
+    "min_premiere": "25.6",
+}
+GIMBAL_FILE = f"downloads/gimbal/Gimbal-{GIMBAL['version']}.ccx"
+
+# ---------- Grip releases ----------
+# One panel of one-click Premiere actions. Source in src/grip; src/grip/ACTIONS.md explains
+# how to add an action (tests: node src/grip/dev/grip-tests.js). Same release routine as above.
+GRIP = {
+    "version": "1.1.1",
+    "summary": "",  # one short line shown in the panel's update notice, e.g. "New action: Remove gaps"
+    "min_premiere": "25.6",
+}
+GRIP_FILE = f"downloads/grip/Grip-{GRIP['version']}.ccx"
+
 # ---------- Lightdesk releases ----------
 # The Mac photo viewer (first released as Sift), built and tested in the private
 # jordanmansfield-lang/sift repo. Its CI writes each release here: content/releases/lightdesk.json
@@ -73,6 +94,8 @@ TOKENS = {
     "{tonal.version}": TONAL["version"], "{tonal.min_premiere}": TONAL["min_premiere"], "{tonal.file}": TONAL_FILE,
     "{bridge.version}": BRIDGE["version"], "{bridge.file}": BRIDGE_FILE,
     "{dolly.version}": DOLLY["version"], "{dolly.min_premiere}": DOLLY["min_premiere"], "{dolly.file}": DOLLY_FILE,
+    "{gimbal.version}": GIMBAL["version"], "{gimbal.min_premiere}": GIMBAL["min_premiere"], "{gimbal.file}": GIMBAL_FILE,
+    "{grip.version}": GRIP["version"], "{grip.min_premiere}": GRIP["min_premiere"], "{grip.file}": GRIP_FILE,
     "{lightdesk.version}": LIGHTDESK["version"], "{lightdesk.min_macos}": LIGHTDESK["min_macos"], "{lightdesk.file}": LIGHTDESK_FILE,
 }
 
@@ -331,6 +354,7 @@ with open(OUT + "/assets/favicon.svg", "w") as f:
     f.write('''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><radialGradient id="g" cx="0.3" cy="0.35" r="0.75"><stop offset="0" stop-color="#f2b25c"/><stop offset="0.55" stop-color="#e9772f"/><stop offset="1" stop-color="#e9772f" stop-opacity="0"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="#f7f5f0"/><circle cx="26" cy="28" r="30" fill="url(#g)"/></svg>''')
 # ---------- plugin update feeds (each plugin reads its own version.json) ----------
 for slug, name, rel, rel_file in [("tonal", "Tonal", TONAL, TONAL_FILE), ("dolly", "Dolly", DOLLY, DOLLY_FILE),
+                                    ("gimbal", "Gimbal", GIMBAL, GIMBAL_FILE), ("grip", "Grip", GRIP, GRIP_FILE),
                                     ("lightdesk", "Lightdesk", LIGHTDESK, LIGHTDESK_FILE)]:
     os.makedirs(f"{OUT}/downloads/{slug}", exist_ok=True)
     if not os.path.exists(f"{OUT}/{rel_file}"):

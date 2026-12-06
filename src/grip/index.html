@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="gr-wrap">
+    <div class="gr-top">
+      <div class="gr-title">Grip</div>
+      <div class="gr-icon" id="grDiagToggle" title="Log">i</div>
+    </div>
+
+    <div class="gr-notice gr-hidden" id="grNotice">
+      <div id="grNoticeText">A new version of Grip is available</div>
+      <div class="gr-row gr-notice-actions">
+        <div class="gr-notice-btn gr-notice-get" id="grNoticeGet">Download</div>
+        <div class="gr-notice-btn" id="grNoticeLater" title="Hide until the next version">Later</div>
+      </div>
+    </div>
+
+    <div class="gr-selection" id="grSelection">Nothing selected</div>
+
+    <div id="grActions"></div>
+
+    <div class="gr-diag gr-hidden" id="grDiag">
+      <div class="gr-row gr-diag-head">
+        <span class="gr-label">Log</span>
+        <span class="gr-link" id="grDiagCopy">Copy</span>
+      </div>
+      <textarea class="gr-diag-text" id="grDiagText" readonly></textarea>
+    </div>
+
+    <div class="gr-foot" id="grFoot"></div>
+  </div>
+  <!-- shared helpers, then one file per action, then the panel itself -->
+  <script src="core.js"></script>
+  <script src="actions/warp-stabilizer.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

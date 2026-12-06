@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="gm-wrap">
+    <div class="gm-top">
+      <div class="gm-title">Gimbal</div>
+      <div class="gm-icon" id="gmDiagToggle" title="Diagnostics">i</div>
+    </div>
+
+    <div class="gm-notice gm-hidden" id="gmNotice">
+      <div id="gmNoticeText">A new version of Gimbal is available</div>
+      <div class="gm-row gm-notice-actions">
+        <div class="gm-notice-btn gm-notice-get" id="gmNoticeGet">Download</div>
+        <div class="gm-notice-btn" id="gmNoticeLater" title="Hide until the next version">Later</div>
+      </div>
+    </div>
+
+    <div class="gm-section">
+      <div class="gm-label">Nest size</div>
+      <div class="gm-seg" id="gmSize"></div>
+      <div class="gm-sub" id="gmSizeNote"></div>
+    </div>
+
+    <div class="gm-section">
+      <div class="gm-label">Smoothness</div>
+      <div class="gm-row">
+        <div class="gm-seg gm-grow" id="gmSmooth"></div>
+        <div class="gm-custom">
+          <input class="gm-input" id="gmSmoothInput" type="text" value="10">
+          <span class="gm-unit">%</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="gm-more-toggle" id="gmMoreToggle">+ More settings</div>
+    <div class="gm-more gm-hidden" id="gmMore">
+      <div class="gm-section">
+        <div class="gm-label">Method</div>
+        <div class="gm-seg gm-seg-wrap" id="gmMethod"></div>
+      </div>
+      <div class="gm-section">
+        <div class="gm-label">Framing</div>
+        <div class="gm-seg gm-seg-wrap" id="gmFraming"></div>
+      </div>
+      <div class="gm-section">
+        <div class="gm-label">Clip audio</div>
+        <div class="gm-seg" id="gmAudio"></div>
+      </div>
+      <div class="gm-section">
+        <div class="gm-label">Analyse</div>
+        <div class="gm-seg" id="gmQueue"></div>
+      </div>
+    </div>
+
+    <div class="gm-go" id="gmGo">Select clips on the timeline</div>
+    <div class="gm-update gm-hidden" id="gmUpdate"></div>
+
+    <div class="gm-status gm-hidden" id="gmStatus">
+      <div class="gm-status-line" id="gmStatusLine"></div>
+      <div class="gm-bar"><div class="gm-bar-fill" id="gmBarFill"></div></div>
+      <div class="gm-status-sub" id="gmStatusSub"></div>
+      <div class="gm-row gm-status-actions" id="gmStatusActions"></div>
+    </div>
+
+    <div class="gm-report gm-hidden" id="gmReport"></div>
+
+    <div class="gm-diag gm-hidden" id="gmDiag">
+      <div class="gm-row gm-diag-head">
+        <span class="gm-label">Log</span>
+        <span class="gm-link" id="gmDiagCopy">Copy</span>
+      </div>
+      <textarea class="gm-diag-text" id="gmDiagText" readonly></textarea>
+    </div>
+
+    <div class="gm-foot" id="gmFoot"></div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>

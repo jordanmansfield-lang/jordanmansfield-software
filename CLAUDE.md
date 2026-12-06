@@ -1,7 +1,7 @@
 # Notes for working on this repo
 
 - Site copy, links and image paths live in `content/site.json`, which Jordan edits through /admin. Change words there,
-  not in `build.py`. `build.py` only holds templates and the plugin release blocks (`TONAL`, `BRIDGE`, `DOLLY`).
+  not in `build.py`. `build.py` only holds templates and the plugin release blocks (`TONAL`, `BRIDGE`, `DOLLY`, `GIMBAL`, `GRIP`).
 - Lightdesk's release data comes from the app's own repo (jordanmansfield-lang/sift): its CI writes
   `content/releases/lightdesk.json`, `public/downloads/lightdesk/Lightdesk-<version>.zip` (what the app's updater
   downloads), `Lightdesk-<version>.dmg` (the download people get, from 0.4.2) and
@@ -16,3 +16,5 @@
 - `content/site.json` is written by the admin as `JSON.stringify(content, null, 2)` plus a newline. Keep that format
   (UTF-8, two-space indent) so edits from both sides diff cleanly.
 - Never commit `.dev.vars`. The Worker's secrets (`ADMIN_PASSWORD`, `GITHUB_TOKEN`) live in Cloudflare only.
+- Grip (`src/grip`) is Jordan's one panel of Premiere actions: when he asks for a new Premiere chore to be automated,
+  add it to Grip as an action (see `src/grip/ACTIONS.md`) rather than making a new plugin.
