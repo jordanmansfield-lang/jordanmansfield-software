@@ -1,6 +1,6 @@
 {
-  "version": "0.5.6",
-  "summary": "Star ratings, rotate, tabs inside the window, and safer saving all round.",
+  "version": "0.5.7",
+  "summary": "No more freezing: a deep stability pass, plus a default sort and a few things made smoother.",
   "page": "https://jordanmansfield.dev/lightdesk.html",
-  "download": "https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.5.6.dmg"
+  "download": "https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.5.7.dmg"
 }

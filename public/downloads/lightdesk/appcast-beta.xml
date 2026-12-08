@@ -6,13 +6,13 @@
     <description>Updates for Lightdesk</description>
     <language>en</language>
     <item>
-      <title>Lightdesk 0.5.6</title>
-      <pubDate>Sat, 05 Dec 2026 17:40:28 +0000</pubDate>
-      <sparkle:version>97</sparkle:version>
-      <sparkle:shortVersionString>0.5.6</sparkle:shortVersionString>
+      <title>Lightdesk 0.5.7</title>
+      <pubDate>Tue, 08 Dec 2026 14:20:55 +0000</pubDate>
+      <sparkle:version>98</sparkle:version>
+      <sparkle:shortVersionString>0.5.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Star ratings, rotate, tabs inside the window, and safer saving all round.</p><ul><li>Stars: ⌥1 to ⌥5 gives the selected photos stars, and ⌥0 takes them away. Sort by Stars, or show only photos with so many stars. They&#x27;re saved where Lightroom and Photo Mechanic read them</li><li>Rotate with ] and [. The picture is never re-saved: a JPEG&#x27;s own setting changes, and a RAW&#x27;s rotation goes in its .xmp file</li><li>Tabs now open inside the window, under the toolbar. Drag them into any order. Closing the last one leaves the window open, ready for a folder</li><li>Drag photos from the grid onto a folder in the sidebar to move them there, or copy them if it&#x27;s on another drive. Hold ⌥ to copy, ⌘ to move</li><li>⌘Z now undoes tagging, stars, rotating and moving photos</li><li>Tagging a JPEG now leaves everything else in the file exactly as the camera wrote it. 0.5.5 dropped the camera maker&#x27;s own notes and the small preview inside the file; the picture itself was never changed</li><li>A copy or move cut short by a crash or a pulled drive can no longer be mistaken for the finished photo, and a rename cut short is put back next time the folder opens</li><li>Quitting while photos are being copied or moved asks first</li><li>Keyboard shortcuts work straight after clicking a folder in the sidebar</li></ul>]]></description>
-      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.5.6.zip" length="3550427" type="application/octet-stream" sparkle:edSignature="W+lrhajl60L+lLqx1AUJLa8f5V2HIWNSaQcJAJf1rMtmr/rPtKT1GUZyCwhcSZ4FGkG2E/vw45wIGusw8n6ICw=="/>
+      <description><![CDATA[<p>No more freezing: a deep stability pass, plus a default sort and a few things made smoother.</p><ul><li>Dragging photos can no longer freeze Lightdesk. A drive that&#x27;s asleep, or a network drive that&#x27;s stopped answering, used to be able to hang the app as photos were dragged across the sidebar</li><li>Nothing waits on tags being saved any more: dragging, renaming, binning, editing, sending to Lightroom and quitting all stay responsive, with a note if tags are still saving</li><li>The sidebar never holds the app up while it reads a drive, whether that&#x27;s at launch, opening a folder or plugging a drive in</li><li>Lightdesk uses less memory over a long session, and lets go of pictures at once if the Mac runs short</li><li>Moving lots of photos to the Bin happens in the background</li><li>Choose how new tabs start sorted in Lightdesk › Settings. Each tab now keeps its own sort</li><li>The window opens filling the screen</li><li>⌘N opens a new tab, the same as ⌘T. Lightdesk is one window</li><li>Clicking a folder under Locations keeps the highlight there, even if it&#x27;s also a favourite</li><li>If Lightdesk ever does stop answering, it notes when and what it was doing in a small log on your Mac, to help find the cause. Nothing is sent anywhere</li></ul>]]></description>
+      <enclosure url="https://jordanmansfield.dev/downloads/lightdesk/Lightdesk-0.5.7.zip" length="3681191" type="application/octet-stream" sparkle:edSignature="wPoqhBHp6/KBbHxiKS4fJQmHXRKL8nd9DuVsa3TowQgjYFAxlFTzJ5Wn1bAkdEFV2gy5Vqh6JGLaOrnn8gySBg=="/>
     </item>
     <item>
       <title>Lightdesk 0.5.4</title>

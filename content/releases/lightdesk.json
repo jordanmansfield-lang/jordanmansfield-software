@@ -1,20 +1,21 @@
 {
-  "version": "0.5.6",
-  "build": "97",
+  "version": "0.5.7",
+  "build": "98",
   "min_macos": "13.0",
-  "summary": "Star ratings, rotate, tabs inside the window, and safer saving all round.",
+  "summary": "No more freezing: a deep stability pass, plus a default sort and a few things made smoother.",
   "notes": [
-    "Stars: ⌥1 to ⌥5 gives the selected photos stars, and ⌥0 takes them away. Sort by Stars, or show only photos with so many stars. They're saved where Lightroom and Photo Mechanic read them",
-    "Rotate with ] and [. The picture is never re-saved: a JPEG's own setting changes, and a RAW's rotation goes in its .xmp file",
-    "Tabs now open inside the window, under the toolbar. Drag them into any order. Closing the last one leaves the window open, ready for a folder",
-    "Drag photos from the grid onto a folder in the sidebar to move them there, or copy them if it's on another drive. Hold ⌥ to copy, ⌘ to move",
-    "⌘Z now undoes tagging, stars, rotating and moving photos",
-    "Tagging a JPEG now leaves everything else in the file exactly as the camera wrote it. 0.5.5 dropped the camera maker's own notes and the small preview inside the file; the picture itself was never changed",
-    "A copy or move cut short by a crash or a pulled drive can no longer be mistaken for the finished photo, and a rename cut short is put back next time the folder opens",
-    "Quitting while photos are being copied or moved asks first",
-    "Keyboard shortcuts work straight after clicking a folder in the sidebar"
+    "Dragging photos can no longer freeze Lightdesk. A drive that's asleep, or a network drive that's stopped answering, used to be able to hang the app as photos were dragged across the sidebar",
+    "Nothing waits on tags being saved any more: dragging, renaming, binning, editing, sending to Lightroom and quitting all stay responsive, with a note if tags are still saving",
+    "The sidebar never holds the app up while it reads a drive, whether that's at launch, opening a folder or plugging a drive in",
+    "Lightdesk uses less memory over a long session, and lets go of pictures at once if the Mac runs short",
+    "Moving lots of photos to the Bin happens in the background",
+    "Choose how new tabs start sorted in Lightdesk › Settings. Each tab now keeps its own sort",
+    "The window opens filling the screen",
+    "⌘N opens a new tab, the same as ⌘T. Lightdesk is one window",
+    "Clicking a folder under Locations keeps the highlight there, even if it's also a favourite",
+    "If Lightdesk ever does stop answering, it notes when and what it was doing in a small log on your Mac, to help find the cause. Nothing is sent anywhere"
   ],
-  "length": 3550427,
-  "ed_signature": "W+lrhajl60L+lLqx1AUJLa8f5V2HIWNSaQcJAJf1rMtmr/rPtKT1GUZyCwhcSZ4FGkG2E/vw45wIGusw8n6ICw==",
-  "date": "Sat, 05 Dec 2026 17:40:28 +0000"
+  "length": 3681191,
+  "ed_signature": "wPoqhBHp6/KBbHxiKS4fJQmHXRKL8nd9DuVsa3TowQgjYFAxlFTzJ5Wn1bAkdEFV2gy5Vqh6JGLaOrnn8gySBg==",
+  "date": "Tue, 08 Dec 2026 14:20:55 +0000"
 }
