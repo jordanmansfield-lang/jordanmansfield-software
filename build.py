@@ -71,6 +71,17 @@ GRIP = {
 }
 GRIP_FILE = f"downloads/grip/Grip-{GRIP['version']}.ccx"
 
+# ---------- Splice releases ----------
+# Fits a run of clips to an exact length. Source in src/splice (tests: node src/splice/dev/splice-tests.js).
+# Same routine as the others: package the .ccx (cd src/splice && zip -r ../../public/downloads/splice/Splice-<version>.ccx
+# manifest.json index.html plan.js main.js styles.css icons), update these lines, run `python3 build.py`, commit and push.
+SPLICE = {
+    "version": "1.0.0",
+    "summary": "",  # one short line shown in the panel's update notice
+    "min_premiere": "25.6",
+}
+SPLICE_FILE = f"downloads/splice/Splice-{SPLICE['version']}.ccx"
+
 # ---------- Lightdesk releases ----------
 # The Mac photo viewer (first released as Sift), built and tested in the private
 # jordanmansfield-lang/sift repo. Its CI writes each release here: content/releases/lightdesk.json
@@ -96,6 +107,7 @@ TOKENS = {
     "{dolly.version}": DOLLY["version"], "{dolly.min_premiere}": DOLLY["min_premiere"], "{dolly.file}": DOLLY_FILE,
     "{gimbal.version}": GIMBAL["version"], "{gimbal.min_premiere}": GIMBAL["min_premiere"], "{gimbal.file}": GIMBAL_FILE,
     "{grip.version}": GRIP["version"], "{grip.min_premiere}": GRIP["min_premiere"], "{grip.file}": GRIP_FILE,
+    "{splice.version}": SPLICE["version"], "{splice.min_premiere}": SPLICE["min_premiere"], "{splice.file}": SPLICE_FILE,
     "{lightdesk.version}": LIGHTDESK["version"], "{lightdesk.min_macos}": LIGHTDESK["min_macos"], "{lightdesk.file}": LIGHTDESK_FILE,
 }
 
@@ -355,6 +367,7 @@ with open(OUT + "/assets/favicon.svg", "w") as f:
 # ---------- plugin update feeds (each plugin reads its own version.json) ----------
 for slug, name, rel, rel_file in [("tonal", "Tonal", TONAL, TONAL_FILE), ("dolly", "Dolly", DOLLY, DOLLY_FILE),
                                     ("gimbal", "Gimbal", GIMBAL, GIMBAL_FILE), ("grip", "Grip", GRIP, GRIP_FILE),
+                                    ("splice", "Splice", SPLICE, SPLICE_FILE),
                                     ("lightdesk", "Lightdesk", LIGHTDESK, LIGHTDESK_FILE)]:
     os.makedirs(f"{OUT}/downloads/{slug}", exist_ok=True)
     if not os.path.exists(f"{OUT}/{rel_file}"):

@@ -1,5 +1,5 @@
 {
-  "_readme": "Everything on jordanmansfield.dev that you can edit. Edited at /admin; build.py turns it into the pages in public/. Text can include {tonal.version}, {tonal.min_premiere}, {tonal.file}, {bridge.version}, {bridge.file}, {dolly.version}, {dolly.min_premiere}, {dolly.file}, {lightdesk.version}, {lightdesk.min_macos} and {lightdesk.file}, which are filled in from the release blocks in build.py.",
+  "_readme": "Everything on jordanmansfield.dev that you can edit. Edited at /admin; build.py turns it into the pages in public/. Text can include {tonal.version}, {tonal.min_premiere}, {tonal.file}, {bridge.version}, {bridge.file}, {dolly.version}, {dolly.min_premiere}, {dolly.file}, {splice.version}, {splice.min_premiere}, {splice.file}, {lightdesk.version}, {lightdesk.min_macos} and {lightdesk.file}, which are filled in from the release blocks in build.py.",
   "home": {
     "title": "Jordan Mansfield",
     "description": "Wedding photographer in Horsham, West Sussex, building the software his work runs on.",
@@ -468,6 +468,95 @@
         {
           "label": "Download Grip {grip.version}",
           "url": "{grip.file}",
+          "download": true
+        }
+      ]
+    },
+    {
+      "slug": "splice",
+      "show": true,
+      "name": "Splice",
+      "display": "Spl*ice*",
+      "kind": "Premiere Pro plugin",
+      "short": "Fit a run of clips to an exact length, a frame or two off each",
+      "tag": "Premiere",
+      "lede": "Make a run of clips fit between two points in the music, to the frame, in Premiere Pro.",
+      "meta": [
+        {
+          "label": "Works with",
+          "value": "Premiere Pro {splice.min_premiere} or later"
+        },
+        {
+          "label": "Version",
+          "value": "{splice.version}"
+        }
+      ],
+      "image": {
+        "src": "assets/splice-panel.jpg",
+        "alt": "The Splice panel: 10 clips on V1, now 0:37:15, target 0:33:00, a list showing 6 frames off the start and 7 off the end of each clip with one clip locked, and a Trim 10 clips to 0:33:00 button"
+      },
+      "about_title": "What it does",
+      "body": [
+        "One song ends at 1:30 and the next starts at 2:15, and the clips in between run seven seconds long. The fix is to shave a frame or two off every clip until the run fits, by hand, one clip at a time.",
+        "Splice is a docked panel. Select the run and give it a target: type a length, or take it from the sequence’s In and Out, two markers, or the gap before the next clip. It shares the trim evenly across every clip, closes the run up and lands it on the target to the frame. A list shows what comes off each clip before you commit, and you can lock any clip you want left alone.",
+        "Audio cut with its picture gets the same trim, so it stays in sync. Music and everything outside the run are left alone, and if a clip would land on something else Splice stops and tells you. The whole thing is one undo."
+      ],
+      "sections": [
+        {
+          "title": "Install",
+          "rows": [
+            {
+              "name": "Download",
+              "text": "Get the .ccx file using the button above.",
+              "status": ""
+            },
+            {
+              "name": "Install",
+              "text": "Quit Premiere, then double-click the file. Creative Cloud asks you to confirm. It warns you to only install plugins from sources you trust.",
+              "status": ""
+            },
+            {
+              "name": "Open",
+              "text": "In Premiere, choose Window → UXP Plugins → Splice, then dock the panel wherever suits you.",
+              "status": ""
+            },
+            {
+              "name": "Update",
+              "text": "When a new version is out, a notice appears in the panel. Download it and double-click the new file to replace the old one.",
+              "status": ""
+            }
+          ]
+        },
+        {
+          "title": "Good to know",
+          "rows": [
+            {
+              "name": "One track",
+              "text": "Select the run on a single video track. Clips stacked on the tracks above aren’t moved with it.",
+              "status": ""
+            },
+            {
+              "name": "Longer too",
+              "text": "Splice can lengthen a run where the clips have spare media. If there isn’t enough, it goes as far as it can and tells you how many frames short it fell.",
+              "status": ""
+            },
+            {
+              "name": "Transitions",
+              "text": "Premiere doesn’t tell a plugin where transitions are, so Splice leaves them in place. Look them over afterwards.",
+              "status": ""
+            },
+            {
+              "name": "Limits",
+              "text": "No clip is trimmed below 12 frames unless you change the minimum.",
+              "status": ""
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Download Splice {splice.version}",
+          "url": "{splice.file}",
           "download": true
         }
       ]

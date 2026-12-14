@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sp-wrap">
+    <div class="sp-top">
+      <div class="sp-title">Splice</div>
+      <div class="sp-icon" id="spDiagToggle" title="Diagnostics">i</div>
+    </div>
+
+    <div class="sp-notice sp-hidden" id="spNotice">
+      <div id="spNoticeText">A new version of Splice is available</div>
+      <div class="sp-row sp-notice-actions">
+        <div class="sp-notice-btn sp-notice-get" id="spNoticeGet">Download</div>
+        <div class="sp-notice-btn" id="spNoticeLater" title="Hide until the next version">Later</div>
+      </div>
+    </div>
+
+    <div class="sp-head">
+      <div class="sp-count" id="spCount">No run selected</div>
+      <div class="sp-times">
+        <div class="sp-time">
+          <div class="sp-label">Now</div>
+          <div class="sp-time-value sp-time-dim" id="spNow">–</div>
+        </div>
+        <div class="sp-time-arrow">→</div>
+        <div class="sp-time">
+          <div class="sp-label">Target</div>
+          <div class="sp-time-value" id="spTarget">–</div>
+        </div>
+      </div>
+      <div class="sp-delta" id="spDelta"></div>
+    </div>
+
+    <div class="sp-section">
+      <div class="sp-label">Set the target from</div>
+      <div class="sp-seg" id="spMode"></div>
+      <div class="sp-row sp-type" id="spTypeRow">
+        <input class="sp-input-wide" id="spTargetInput" type="text" placeholder="45 · 45:12 · 1:02:10 · 1080f">
+      </div>
+      <div class="sp-row sp-pair sp-hidden" id="spPair">
+        <div class="sp-step" id="spPrev" title="Use the pair of markers before">‹</div>
+        <div class="sp-step" id="spNext" title="Use the pair of markers after">›</div>
+        <div class="sp-pair-label">Other markers</div>
+      </div>
+      <div class="sp-sub sp-hidden" id="spTargetNote"></div>
+      <div class="sp-nudges">
+        <div class="sp-nudge" id="spM1s" title="One second shorter">− 1s</div>
+        <div class="sp-nudge" id="spM1f" title="One frame shorter">− 1f</div>
+        <div class="sp-nudge" id="spP1f" title="One frame longer">+ 1f</div>
+        <div class="sp-nudge" id="spP1s" title="One second longer">+ 1s</div>
+      </div>
+      <div class="sp-slider-row sp-hidden" id="spSliderRow">
+        <input class="sp-slider" id="spSlider" type="range" min="0" max="100" value="50">
+        <div class="sp-slider-ends"><span id="spSliderLo"></span><span id="spSliderHi"></span></div>
+      </div>
+    </div>
+
+    <div class="sp-section sp-half-row">
+      <div class="sp-half">
+        <div class="sp-label">Trim each clip at</div>
+        <div class="sp-seg" id="spFrom"></div>
+      </div>
+      <div class="sp-half-gap"></div>
+      <div class="sp-half">
+        <div class="sp-label">Keep fixed</div>
+        <div class="sp-seg" id="spAnchor"></div>
+      </div>
+    </div>
+
+    <div class="sp-more-toggle" id="spMoreToggle">+ More settings</div>
+    <div class="sp-more sp-hidden" id="spMore">
+      <div class="sp-section">
+        <div class="sp-label">Shortest a clip can go</div>
+        <div class="sp-row">
+          <input class="sp-input" id="spMinInput" type="text" value="12">
+          <span class="sp-unit">frames</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="sp-section sp-hidden" id="spPreview">
+      <div class="sp-label">What changes</div>
+      <div class="sp-list" id="spList"></div>
+      <div class="sp-sub">Click a square to lock a clip so it's left alone.</div>
+    </div>
+
+    <div class="sp-warn sp-hidden" id="spWarn"></div>
+
+    <div class="sp-go sp-go-off" id="spGo">Select a run of clips on the timeline</div>
+
+    <div class="sp-report sp-hidden" id="spReport"></div>
+
+    <div class="sp-diag sp-hidden" id="spDiag">
+      <div class="sp-row sp-diag-head">
+        <span class="sp-label">Log</span>
+        <span class="sp-link" id="spDiagCopy">Copy</span>
+      </div>
+      <textarea class="sp-diag-text" id="spDiagText" readonly></textarea>
+    </div>
+
+    <div class="sp-foot" id="spFoot"></div>
+  </div>
+  <script src="plan.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Splice — Jordan Mansfield</title>
+<meta name="description" content="Make a run of clips fit between two points in the music, to the frame, in Premiere Pro.">
+<link rel="canonical" href="https://jordanmansfield.dev/splice">
+<meta property="og:url" content="https://jordanmansfield.dev/splice">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jordan Mansfield">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Splice — Jordan Mansfield">
+<meta property="og:description" content="Make a run of clips fit between two points in the music, to the frame, in Premiere Pro.">
+<meta name="twitter:title" content="Splice — Jordan Mansfield">
+<meta name="twitter:description" content="Make a run of clips fit between two points in the music, to the frame, in Premiere Pro.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f7f5f0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header wrap">
+<div class="site-header__left"><a class="wordmark" href="index.html">Jordan Mansfield</a><a class="back" href="index.html#work">← All work</a></div>
+<nav aria-label="Main"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+</header>
+<main id="main">
+<section class="hero hero--project">
+<div class="leak leak--project" aria-hidden="true"><div class="leak__a"></div><div class="leak__b"></div></div>
+<div class="wrap hero__inner">
+
+<p class="eyebrow mono">07 — Premiere Pro plugin</p>
+<h1 class="display display--project">Spl<em>ice</em></h1>
+<p class="lede">Make a run of clips fit between two points in the music, to the frame, in Premiere Pro.</p>
+<dl class="meta"><div class="meta__item"><dt class="mono muted">Works with</dt><dd>Premiere Pro 25.6 or later</dd></div><div class="meta__item"><dt class="mono muted">Version</dt><dd>1.0.0</dd></div></dl>
+<p class="cta"><a href="downloads/splice/Splice-1.0.0.ccx" download>Download Splice 1.0.0 ↓</a></p>
+</div>
+</section>
+
+<section class="wrap section--tight">
+<figure class="shot"><img src="assets/splice-panel.jpg" alt="The Splice panel: 10 clips on V1, now 0:37:15, target 0:33:00, a list showing 6 frames off the start and 7 off the end of each clip with one clip locked, and a Trim 10 clips to 0:33:00 button"></figure>
+</section>
+
+<section class="wrap section split">
+<h2>What it does</h2>
+<div class="split__body muted"><p>One song ends at 1:30 and the next starts at 2:15, and the clips in between run seven seconds long. The fix is to shave a frame or two off every clip until the run fits, by hand, one clip at a time.</p><p>Splice is a docked panel. Select the run and give it a target: type a length, or take it from the sequence’s In and Out, two markers, or the gap before the next clip. It shares the trim evenly across every clip, closes the run up and lands it on the target to the frame. A list shows what comes off each clip before you commit, and you can lock any clip you want left alone.</p><p>Audio cut with its picture gets the same trim, so it stays in sync. Music and everything outside the run are left alone, and if a clip would land on something else Splice stops and tells you. The whole thing is one undo.</p></div>
+</section>
+
+<section class="wrap section">
+<div class="section__head"><h2>Install</h2><span class="mono muted">(04)</span></div>
+<ol class="rows"><li class="road__row"><span class="mono muted row__n">01</span><span class="road__name">Download</span><span class="muted road__desc">Get the .ccx file using the button above.</span><span class="mono road__status"></span></li><li class="road__row"><span class="mono muted row__n">02</span><span class="road__name">Install</span><span class="muted road__desc">Quit Premiere, then double-click the file. Creative Cloud asks you to confirm. It warns you to only install plugins from sources you trust.</span><span class="mono road__status"></span></li><li class="road__row"><span class="mono muted row__n">03</span><span class="road__name">Open</span><span class="muted road__desc">In Premiere, choose Window → UXP Plugins → Splice, then dock the panel wherever suits you.</span><span class="mono road__status"></span></li><li class="road__row"><span class="mono muted row__n">04</span><span class="road__name">Update</span><span class="muted road__desc">When a new version is out, a notice appears in the panel. Download it and double-click the new file to replace the old one.</span><span class="mono road__status"></span></li></ol>
+</section><section class="wrap section">
+<div class="section__head"><h2>Good to know</h2><span class="mono muted">(04)</span></div>
+<ol class="rows"><li class="road__row"><span class="mono muted row__n">01</span><span class="road__name">One track</span><span class="muted road__desc">Select the run on a single video track. Clips stacked on the tracks above aren’t moved with it.</span><span class="mono road__status"></span></li><li class="road__row"><span class="mono muted row__n">02</span><span class="road__name">Longer too</span><span class="muted road__desc">Splice can lengthen a run where the clips have spare media. If there isn’t enough, it goes as far as it can and tells you how many frames short it fell.</span><span class="mono road__status"></span></li><li class="road__row"><span class="mono muted row__n">03</span><span class="road__name">Transitions</span><span class="muted road__desc">Premiere doesn’t tell a plugin where transitions are, so Splice leaves them in place. Look them over afterwards.</span><span class="mono road__status"></span></li><li class="road__row"><span class="mono muted row__n">04</span><span class="road__name">Limits</span><span class="muted road__desc">No clip is trimmed below 12 frames unless you change the minimum.</span><span class="mono road__status"></span></li></ol>
+</section>
+
+<section class="wrap section--tight">
+<a class="next" href="framesync.html"><span class="mono muted">Next — 08</span><span class="next__name">FrameSync <em>→</em></span></a>
+</section>
+</main>
+<footer class="site-footer wrap"><span>© 2026 Jordan Mansfield</span><span>Horsham, West Sussex</span></footer>
+</body>
+</html>
