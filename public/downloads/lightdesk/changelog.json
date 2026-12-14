@@ -1,0 +1,284 @@
+{
+  "releases": [
+    {
+      "version": "0.5.7",
+      "date": "2026-12-08T14:20:55+00:00",
+      "summary": "No more freezing: a deep stability pass, plus a default sort and a few things made smoother.",
+      "notes": [
+        "Dragging photos can no longer freeze Lightdesk. A drive that's asleep, or a network drive that's stopped answering, used to be able to hang the app as photos were dragged across the sidebar",
+        "Nothing waits on tags being saved any more: dragging, renaming, binning, editing, sending to Lightroom and quitting all stay responsive, with a note if tags are still saving",
+        "The sidebar never holds the app up while it reads a drive, whether that's at launch, opening a folder or plugging a drive in",
+        "Lightdesk uses less memory over a long session, and lets go of pictures at once if the Mac runs short",
+        "Moving lots of photos to the Bin happens in the background",
+        "Choose how new tabs start sorted in Lightdesk › Settings. Each tab now keeps its own sort",
+        "The window opens filling the screen",
+        "⌘N opens a new tab, the same as ⌘T. Lightdesk is one window",
+        "Clicking a folder under Locations keeps the highlight there, even if it's also a favourite",
+        "If Lightdesk ever does stop answering, it notes when and what it was doing in a small log on your Mac, to help find the cause. Nothing is sent anywhere"
+      ]
+    },
+    {
+      "version": "0.5.6",
+      "date": "2026-12-05T17:38:31+00:00",
+      "summary": "Star ratings, rotate, tabs inside the window, and safer saving all round.",
+      "notes": [
+        "Stars: ⌥1 to ⌥5 gives the selected photos stars, and ⌥0 takes them away. Sort by Stars, or show only photos with so many stars. They're saved where Lightroom and Photo Mechanic read them",
+        "Rotate with ] and [. The picture is never re-saved: a JPEG's own setting changes, and a RAW's rotation goes in its .xmp file",
+        "Tabs now open inside the window, under the toolbar. Drag them into any order. Closing the last one leaves the window open, ready for a folder",
+        "Drag photos from the grid onto a folder in the sidebar to move them there, or copy them if it's on another drive. Hold ⌥ to copy, ⌘ to move",
+        "⌘Z now undoes tagging, stars, rotating and moving photos",
+        "Tagging a JPEG now leaves everything else in the file exactly as the camera wrote it. 0.5.5 dropped the camera maker's own notes and the small preview inside the file; the picture itself was never changed",
+        "A copy or move cut short by a crash or a pulled drive can no longer be mistaken for the finished photo, and a rename cut short is put back next time the folder opens",
+        "Quitting while photos are being copied or moved asks first",
+        "Keyboard shortcuts work straight after clicking a folder in the sidebar"
+      ]
+    },
+    {
+      "version": "0.5.5",
+      "date": "2026-12-05T10:07:06+00:00",
+      "summary": "Manual sort, and colour tags on JPEGs that Lightroom can read.",
+      "notes": [
+        "Choose Manual in the Sort bar and drag photos into any order. A RAW and its JPEG move together",
+        "Rename (⇧⌘R) numbers your photos in that order. The order is saved with the folder, and ⌘Z puts a move back",
+        "Colour tags on JPEGs are now saved inside the photo, like Photo Mechanic does, and the old .xmp files beside them are tidied away. RAWs keep theirs",
+        "The Sort buttons are the same height as the rest of the toolbar"
+      ]
+    },
+    {
+      "version": "0.5.4",
+      "date": "2026-12-04T17:37:47+00:00",
+      "summary": "Manual sort: put your photos in your own order, then rename them in it.",
+      "notes": [
+        "Choose Manual in the Sort bar and drag photos into any order. A RAW and its JPEG move together",
+        "Dragging while another sort is on switches to Manual, starting from the order you were looking at",
+        "The order is saved with the folder, so it's still there next time. Photos added later go at the end",
+        "Rename (⇧⌘R) numbers your photos in this order, and the order stays after renaming",
+        "⌘Z puts a move back"
+      ]
+    },
+    {
+      "version": "0.5.3",
+      "date": "2026-12-04T17:26:48+00:00",
+      "summary": "Getting ready for beta versions.",
+      "notes": [
+        "Licences picked to try new features early can now be offered beta versions of Lightdesk, as well as the regular ones",
+        "So it knows which to offer, Lightdesk tells lightdesk.co which licence is checking for updates, as a scrambled code: never your key or your email"
+      ]
+    },
+    {
+      "version": "0.5.2",
+      "date": "2026-12-04T13:03:42+00:00",
+      "summary": "Lots of small fixes and polish, from a top-to-bottom check before launch.",
+      "notes": [
+        "A RAW and its JPEG now share one tag: tag either and both show it straight away, and renaming one renames both",
+        "With folders open in two tabs, each one keeps its own tags and capture times",
+        "The sidebar picks up folders made or removed since it last looked, like the new folder from an import",
+        "If the folder you last had open has gone (an unplugged card or drive), Lightdesk opens Pictures instead",
+        "⌘X, ⌘C and ⌘V work in every text box, like the licence key and new names",
+        "Copy, Move, Open and the File menu's photo commands grey out when there's nothing selected to act on",
+        "Hiding the Info panel or the filmstrip refits the photo, and dates in the Info panel follow your Mac's own style",
+        "The Import window counts photos, clips and other files separately, and its wording is clearer",
+        "Tagging in a folder you can't change says so, instead of quietly doing nothing",
+        "Plus a sidebar that keeps its width, tidier buttons, and an import history that copes with a full drive"
+      ]
+    },
+    {
+      "version": "0.5.1",
+      "date": "2026-12-03T15:06:51+00:00",
+      "summary": "Import straight into a folder you've already made.",
+      "notes": [
+        "In the Import window, untick \"Make a new folder for this shoot\" and the photos go straight into the folder you choose, like a job's Stills › RAW folder, and the backup's too. Lightdesk remembers which way you like it",
+        "If that folder last had photos more than two days ago, Import says so, so a new shoot doesn't land in the last one's folder by mistake",
+        "Fixed: after renaming (twice in a row, with Undo, or in Finder) a thumbnail could show the photo or clip that had that name before. Pictures now always come from the file that has the name now",
+        "A new tab (⌘T) opens blank, ready for a folder: drag one in from Finder, click Open Folder…, or pick one in the sidebar. Dropping photos opens their folder with them picked out"
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "date": "2026-12-03T14:06:06+00:00",
+      "summary": "Nikon, Sony and Fujifilm RAWs, as quick and sharp as Canon's.",
+      "notes": [
+        "Lightdesk now shows the full-size preview Nikon and recent Sony cameras keep inside their RAW files, so photos appear straight away and are sharp at 100%. Nikon's high-efficiency NEFs (Z8, Z6III) show now too",
+        "Fujifilm RAFs show straight away from the camera's own preview, the X-T5 and X-H2 included, with their capture times and camera details",
+        "Zoom in on a photo whose camera keeps only a small preview (older Sony bodies, Fujifilm) and Lightdesk develops the whole photo, when macOS knows the camera",
+        "A photo opened straight into full view shows when it was taken in the Info panel, not the file's date",
+        "Photos that arrive in a folder while it's still loading no longer stop the rest getting their capture times and tags",
+        "Moving photos: if a photo can't move, its tag file and RAW or JPEG partner stay with it, and Cancel finishes the photo in hand first",
+        "Send to Lightroom lists each Lightroom once, even with an old copy on another drive"
+      ]
+    },
+    {
+      "version": "0.4.9",
+      "date": "2026-12-03T10:37:09+00:00",
+      "summary": "Send your picks straight to Lightroom.",
+      "notes": [
+        "File › Send to Lightroom (⇧⌘L), also when you right-click a photo: Lightroom opens its Import window with just the photos you selected. Your colour tags come with RAW files, in their .xmp files",
+        "If you have Lightroom Classic and Lightroom, Lightdesk asks which one the first time. You can change it in Lightdesk › Settings"
+      ]
+    },
+    {
+      "version": "0.4.8",
+      "date": "2026-12-02T13:12:42+00:00",
+      "summary": "Shift-click and Shift-arrows pick up where you left off after full view.",
+      "notes": [
+        "Open a selection in full view, look through it and go back to thumbnails: Shift-click and Shift-arrows now grow or shrink the selection from its last photo, as before you opened it, not from the photo you were last looking at"
+      ]
+    },
+    {
+      "version": "0.4.7",
+      "date": "2026-12-02T10:02:43+00:00",
+      "summary": "Moving photos to the Bin makes Finder's Bin sound.",
+      "notes": [
+        "You hear the same sound as Finder when photos go to the Bin, so you know it's happened. It stays quiet if \"Play user interface sound effects\" is off in System Settings › Sound"
+      ]
+    },
+    {
+      "version": "0.4.6",
+      "date": "2026-12-02T09:43:27+00:00",
+      "summary": "Tags only go on photos that are selected.",
+      "notes": [
+        "Clicking empty space and then pressing a tag key no longer tags the photo you had selected before. The same goes for Move to Bin, Rename, Copy, Move and Reveal in Finder: with nothing selected, they do nothing"
+      ]
+    },
+    {
+      "version": "0.4.5",
+      "date": "2026-12-02T09:22:55+00:00",
+      "summary": "A licence now works on up to 3 of your Macs.",
+      "notes": [
+        "Entering your key activates it on that Mac, which needs the internet once. After that Lightdesk works offline as before",
+        "Moving to a new Mac? Choose Lightdesk › Licence… › Deactivate this Mac on the old one, or free it up from Find your licence key on lightdesk.co",
+        "If you already have a key, there's nothing to do: Lightdesk activates it by itself next time it's online"
+      ]
+    },
+    {
+      "version": "0.4.4",
+      "date": "2026-12-02T07:32:38+00:00",
+      "summary": "A colour histogram, and Highlights & Shadows.",
+      "notes": [
+        "The histogram now shows red, green and blue, with the brightness as a fine white line",
+        "Highlights & Shadows: show blown highlights in red, or lost shadow detail in blue, right on the photo, at any zoom. Under the histogram, or click its corners",
+        "The corners light up when a photo clips, and the histogram says how much of the photo is blown or lost"
+      ]
+    },
+    {
+      "version": "0.4.3",
+      "date": "2026-12-02T07:14:25+00:00",
+      "summary": "Tagged photos are outlined in their colour.",
+      "notes": [
+        "In the thumbnails, a tagged photo's whole tile gets a fine line in its tag colour. Selected, it keeps the line, with a white one just inside it",
+        "In full view, the same fine line runs round the whole viewer, so you can see the tag at any zoom. The filmstrip outlines tagged photos too"
+      ]
+    },
+    {
+      "version": "0.4.2",
+      "date": "2026-12-01T19:10:17+00:00",
+      "summary": "Lightdesk offers to move itself into Applications.",
+      "notes": [
+        "Opened straight from the download, or from anywhere but Applications, Lightdesk offers to move itself there in one click, so it's easy to find and can keep itself up to date",
+        "The download from lightdesk.co is now a disk image: open it and drag Lightdesk into Applications"
+      ]
+    },
+    {
+      "version": "0.4.1",
+      "date": "2026-12-01T17:57:09+00:00",
+      "summary": "Licence keys from lightdesk.co now work in Lightdesk.",
+      "notes": [
+        "Lightdesk recognises licence keys from lightdesk.co, bought and free, from this version on, so update before entering a key"
+      ]
+    },
+    {
+      "version": "0.4.0",
+      "date": "2026-11-29T06:46:30+00:00",
+      "summary": "Lightdesk goes on sale (and stays free for you), opens photos from Finder, and Import is back in the toolbar.",
+      "notes": [
+        "Lightdesk has its own website: lightdesk.co",
+        "New users start a 14-day free trial with their email, then buy a licence key from lightdesk.co",
+        "Anyone who used Lightdesk before this version keeps it free, with nothing to do",
+        "Lightdesk › Licence… shows where you stand and takes a licence key",
+        "Open photos from Finder: Lightdesk is now in Open With, and Get Info › Change All… can make it the app for JPEG, HEIC, CR2, CR3 and other RAW files",
+        "A photo opened from Finder shows in full view in its folder; several open selected; a folder or photos dropped on the Dock icon open too",
+        "Import is the first button in the toolbar again, and turns green while a card is in",
+        "On a small window the toolbar tucks away its labels and lesser buttons instead of cutting anything off"
+      ]
+    },
+    {
+      "version": "0.3.4",
+      "date": "2026-11-30T08:26:07+00:00",
+      "summary": "Rename photos, the scroll wheel in full view, and thumbnail sizes that always change.",
+      "notes": [
+        "File › Rename… (⇧⌘R) renames one photo or a batch: your own text plus the end of the original name ({filenamebase:-4}) or a sequence number ({seq}), with every new name shown first",
+        "A RAW and its JPEG keep matching names, their tag file goes with them, nothing is ever overwritten, and ⌘Z puts the old names back",
+        "⌫ moves photos to the Bin in thumbnails and full view, always asking first, and Return says yes",
+        "The scroll wheel steps through photos in full view",
+        "Open several selected photos in full view and you step through just those, still selected when you go back",
+        "After a Shift-click, the arrow keys carry on from the last photo you clicked",
+        "+ and − now always change the thumbnail size you see (a column at a time), and thumbnails can get bigger on big screens",
+        "The Import window's backup row and folder name box are laid out properly"
+      ]
+    },
+    {
+      "version": "0.3.3",
+      "date": "2026-11-29T12:01:47+00:00",
+      "summary": "Import from your card, checked photo by photo. Plus Shift-click, ⌘⌫ to bin and E to edit.",
+      "notes": [
+        "File › Import from Card… (⇧⌘I) copies a card to a folder, and to a backup drive at the same time if you add one",
+        "Every copy is read back from the drive and checked against the card before it's kept, and nothing is ever overwritten",
+        "Put the card back in later and only the new photos are copied, into the same folder",
+        "Thumbnails show what's on the card: new photos lit, ones already imported dimmed",
+        "A receipt in each folder says exactly what was copied, and the card can eject itself when it's done",
+        "Import opens when you put a card in (switch this off in Lightdesk › Settings…)",
+        "Cards stay read-only: Lightdesk never writes to, tags or deletes anything on a card",
+        "Help › Report a Bug, Request a Feature or Ask a Question sends a message straight to Jordan",
+        "Shift-click selects every photo between the last one you clicked and this one (⌘⇧-click adds the run)",
+        "⌘⌫ moves the selected photos to the Bin, after asking. Their .xmp tag files go too",
+        "E opens the selected photos in your editing app. Choose it in Lightdesk › Settings… (the first E asks)",
+        "The status bar shortens your home folder to ~"
+      ]
+    },
+    {
+      "version": "0.3.2",
+      "date": "2026-11-29T05:29:34+00:00",
+      "summary": "Space opens the selected photo.",
+      "notes": [
+        "In the thumbnail view, Space now opens the selected photo, just like Return"
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "date": "2026-11-28T18:42:29+00:00",
+      "summary": "Lightdesk is now signed and notarised by Apple, so it opens without the security warning.",
+      "notes": [
+        "Signed with Jordan Mansfield's Developer ID and checked by Apple before release",
+        "Updates are signed with a new key, so 0.3.0 needs this version downloading by hand once"
+      ]
+    },
+    {
+      "version": "0.3.0",
+      "date": "2026-11-28T16:26:47+00:00",
+      "summary": "Lightdesk now keeps itself up to date.",
+      "notes": [
+        "Checks for a new version once a day and asks before installing it",
+        "Lightdesk › Check for Updates… looks straight away",
+        "Zoomed in, the pointer turns into a hand: drag to move around the photo"
+      ]
+    },
+    {
+      "version": "0.2.1",
+      "date": "2026-11-28T16:26:47+00:00",
+      "summary": "Fixes the Info panel drawing each photo's details over the last one's.",
+      "notes": []
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-11-28T16:26:47+00:00",
+      "summary": "Sift is now Lightdesk, with a new icon.",
+      "notes": []
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-11-28T16:26:47+00:00",
+      "summary": "First release, as Sift.",
+      "notes": []
+    }
+  ]
+}
